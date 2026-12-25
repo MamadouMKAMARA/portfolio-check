@@ -116,6 +116,14 @@ print(resultat.metrics)  # la méthode, puis 1/N
 | [`tests/`](tests) | la suite de tests |
 | [`docs/`](docs) | [résultats](docs/resultats.md), [méthode](docs/methodologie.md), [étude sur 54 ans](docs/etudes/sigma_french.md), tableaux de calcul |
 
+## Et ensuite
+
+Le projet est utilisable tel quel, et en pause. Les pistes, par ordre d'intérêt :
+
+1. **Réduire le biais de survie**, avec la composition du S&P 500 à chaque date. Il faut des données payantes.
+2. **Prévoir le risque plutôt que le rendement**, avec des modèles de volatilité (GARCH) puis de l'apprentissage automatique.
+3. **Mieux traiter les cours manquants**, avec une seule règle partout.
+
 ## Origine
 
 Ce dépôt est la version publique d'un travail personnel, avec un historique neuf. Il prolonge le code de `portfolio_lab`,
