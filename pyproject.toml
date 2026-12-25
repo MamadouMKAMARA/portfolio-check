@@ -1,0 +1,62 @@
+# portfolio_lab — paquet installable (B-010).
+# Dépendances : miroir de requirements.txt (cohérence vérifiée par tests/test_packaging.py).
+# Installation : pip install -e .            (cœur)
+#                pip install -e ".[wiki]"    (+ lecture de la liste S&P 500 sur Wikipédia)
+#                pip install -e ".[notebooks]" / ".[dev]"
+#                pip install -e ".[validation]"  (+ PyPortfolioOpt : tests/test_pypfopt_validation.py)
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfolio-lab"
+dynamic = ["version"]  # lue dans portfolio_lab/__init__.py (__version__)
+description = "Laboratoire d'allocation de portefeuille : estimateurs, optimiseurs, backtest walk-forward."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.2",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "cvxpy>=1.4",
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+    "yfinance>=0.2.40",
+    "requests>=2.28",
+    "tabulate>=0.9",
+    "pyarrow>=14",
+]
+
+[project.optional-dependencies]
+wiki = ["lxml>=4.9", "html5lib>=1.1"]
+notebooks = ["jupyter", "nbformat>=5.9", "nbclient>=0.8"]
+# Outils de développement, mêmes versions que le CI (.github/workflows/ci.yml).
+dev = ["pytest==9.2.0", "ruff==0.17.6"]
+# Validation croisée PyPortfolioOpt (B-015) : tests seulement, jamais importé par le paquet.
+# Version du CI ; l'API utilisée (risk_free_rate=0.0 par défaut, Ω de He-Litterman) est celle de 1.6.0.
+validation = ["pyportfolioopt==1.6.0"]
+
+[tool.setuptools.dynamic]
+version = { attr = "portfolio_lab.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["portfolio_lab", "portfolio_lab.*"]
+
+[tool.pytest.ini_options]
+# Suite pytest hors ligne (B-011). `test_pipeline.py` reste à la racine comme smoke test
+# (script lancé par `python test_pipeline.py`, pas collecté ici : il s'exécute à l'import).
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py310"
+# Hors périmètre pour l'instant : notebooks, script de smoke test.
+extend-exclude = ["notebooks", "test_pipeline.py"]
+
+[tool.ruff.lint]
+# Règles du CI (T-019) = anciennes règles par défaut de ruff : erreurs réelles seulement
+# (F : imports/variables inutilisés, noms indéfinis ; E4/E7/E9 : imports, instructions, syntaxe).
+select = ["E4", "E7", "E9", "F"]

@@ -1,0 +1,3879 @@
+{
+  "conclusion": {
+    "bloc": 6,
+    "essai": "P",
+    "importantes": [],
+    "reponse_globale": "on ne peut pas conclure",
+    "seuil": 0.5,
+    "verdicts": {
+      "Corr. constante": {
+        "bloc_1": "on ne peut pas conclure ; sens établi, importance non établie",
+        "bloc_12": "on ne peut pas conclure ; sens établi, importance non établie",
+        "bloc_6": "on ne peut pas conclure ; sens établi, importance non établie"
+      },
+      "EWMA λ=0.94": {
+        "bloc_1": "on ne peut pas conclure ; sens établi, importance non établie",
+        "bloc_12": "on ne peut pas conclure ; sens établi, importance non établie",
+        "bloc_6": "on ne peut pas conclure ; sens établi, importance non établie"
+      },
+      "EWMA λ=0.97": {
+        "bloc_1": "négligeable",
+        "bloc_12": "négligeable",
+        "bloc_6": "négligeable"
+      },
+      "IEWMA": {
+        "bloc_1": "négligeable",
+        "bloc_12": "négligeable",
+        "bloc_6": "négligeable"
+      },
+      "Ledoit-Wolf": {
+        "bloc_1": "négligeable",
+        "bloc_12": "négligeable",
+        "bloc_6": "négligeable"
+      },
+      "OAS": {
+        "bloc_1": "négligeable",
+        "bloc_12": "négligeable",
+        "bloc_6": "négligeable"
+      },
+      "Rolling-120": {
+        "bloc_1": "négligeable",
+        "bloc_12": "négligeable",
+        "bloc_6": "négligeable"
+      }
+    }
+  },
+  "donnees": {
+    "french30": {
+      "nom": "french30_2026-12-24",
+      "sha256": "c16040c62f7e8a8414e35d30a3404fd3d59dbb667787a91beaa8a4420e42de38"
+    },
+    "french49": {
+      "nom": "french49_2026-12-24",
+      "sha256": "04af8112f73b07193f83b339b917002b58e20a5e943d3c3f500d02fbb20ba1ee"
+    }
+  },
+  "essais": {
+    "D_avant": {
+      "actifs": 49,
+      "comparaisons": {
+        "bloc_1": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -50.12688,
+                -27.687519
+              ],
+              "detectable_corrige": 14.835738,
+              "detectable_individuel": 12.053525,
+              "ecart": -38.9072,
+              "et": 4.30483,
+              "exclut_zero": true,
+              "individuel": [
+                -47.4035,
+                -30.410899
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                804.922798,
+                904.355803
+              ],
+              "detectable_corrige": 65.73993,
+              "detectable_individuel": 53.411424,
+              "ecart": 854.6393,
+              "et": 19.075509,
+              "exclut_zero": true,
+              "individuel": [
+                817.095156,
+                892.183445
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                440.005956,
+                514.255332
+              ],
+              "detectable_corrige": 49.089825,
+              "detectable_individuel": 39.883788,
+              "ecart": 477.130644,
+              "et": 14.24421,
+              "exclut_zero": true,
+              "individuel": [
+                449.275461,
+                504.985827
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                86.6099,
+                121.786535
+              ],
+              "detectable_corrige": 23.256961,
+              "detectable_individuel": 18.895478,
+              "ecart": 104.198218,
+              "et": 6.748385,
+              "exclut_zero": true,
+              "individuel": [
+                90.950118,
+                117.446318
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -7.569499,
+                3.343586
+              ],
+              "detectable_corrige": 7.215164,
+              "detectable_individuel": 5.862072,
+              "ecart": -2.112957,
+              "et": 2.093597,
+              "exclut_zero": false,
+              "individuel": [
+                -6.183003,
+                1.95709
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -4.634229,
+                2.299867
+              ],
+              "detectable_corrige": 4.584464,
+              "detectable_individuel": 3.724719,
+              "ecart": -1.167181,
+              "et": 1.330257,
+              "exclut_zero": false,
+              "individuel": [
+                -3.747949,
+                1.413588
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                184.590794,
+                239.069007
+              ],
+              "detectable_corrige": 36.01816,
+              "detectable_individuel": 29.263512,
+              "ecart": 211.8299,
+              "et": 10.451254,
+              "exclut_zero": true,
+              "individuel": [
+                191.537503,
+                232.122297
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                0.113526,
+                0.707054
+              ],
+              "detectable_corrige": 0.392219,
+              "detectable_individuel": 0.318184,
+              "ecart": 0.41029,
+              "et": 0.113637,
+              "individuel": [
+                0.188437,
+                0.632143
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                0.219646,
+                0.623491
+              ],
+              "detectable_corrige": 0.266871,
+              "detectable_individuel": 0.216497,
+              "ecart": 0.421569,
+              "et": 0.07732,
+              "individuel": [
+                0.271121,
+                0.572017
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -0.032786,
+                0.285526
+              ],
+              "detectable_corrige": 0.210349,
+              "detectable_individuel": 0.170643,
+              "ecart": 0.12637,
+              "et": 0.060944,
+              "individuel": [
+                0.007381,
+                0.245359
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.179811,
+                0.128751
+              ],
+              "detectable_corrige": 0.203906,
+              "detectable_individuel": 0.165416,
+              "ecart": -0.02553,
+              "et": 0.059077,
+              "individuel": [
+                -0.140171,
+                0.089111
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.010857,
+                0.133558
+              ],
+              "detectable_corrige": 0.095433,
+              "detectable_individuel": 0.077419,
+              "ecart": 0.061351,
+              "et": 0.02765,
+              "individuel": [
+                0.007786,
+                0.114915
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.011988,
+                0.046991
+              ],
+              "detectable_corrige": 0.038975,
+              "detectable_individuel": 0.031618,
+              "ecart": 0.017502,
+              "et": 0.011292,
+              "individuel": [
+                -0.004507,
+                0.03951
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                0.031084,
+                0.252826
+              ],
+              "detectable_corrige": 0.146533,
+              "detectable_individuel": 0.118873,
+              "ecart": 0.141955,
+              "et": 0.042455,
+              "individuel": [
+                0.058955,
+                0.224954
+              ]
+            }
+          }
+        },
+        "bloc_12": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -56.024137,
+                -21.790262
+              ],
+              "detectable_corrige": 22.707064,
+              "detectable_individuel": 18.633755,
+              "ecart": -38.9072,
+              "et": 6.654912,
+              "exclut_zero": true,
+              "individuel": [
+                -51.888377,
+                -25.926022
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                780.057443,
+                929.221157
+              ],
+              "detectable_corrige": 98.939135,
+              "detectable_individuel": 81.190926,
+              "ecart": 854.6393,
+              "et": 28.996759,
+              "exclut_zero": true,
+              "individuel": [
+                797.733143,
+                911.545457
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                419.731127,
+                534.530161
+              ],
+              "detectable_corrige": 76.145309,
+              "detectable_individuel": 62.485974,
+              "ecart": 477.130644,
+              "et": 22.316419,
+              "exclut_zero": true,
+              "individuel": [
+                433.313805,
+                520.947482
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                79.184635,
+                129.211801
+              ],
+              "detectable_corrige": 33.182631,
+              "detectable_individuel": 27.230161,
+              "ecart": 104.198218,
+              "et": 9.725057,
+              "exclut_zero": true,
+              "individuel": [
+                85.239882,
+                123.156554
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -10.095309,
+                5.869396
+              ],
+              "detectable_corrige": 10.589265,
+              "detectable_individuel": 8.689709,
+              "ecart": -2.112957,
+              "et": 3.103467,
+              "exclut_zero": false,
+              "individuel": [
+                -8.178689,
+                3.952776
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -7.19548,
+                4.861118
+              ],
+              "detectable_corrige": 7.997048,
+              "detectable_individuel": 6.562496,
+              "ecart": -1.167181,
+              "et": 2.343749,
+              "exclut_zero": false,
+              "individuel": [
+                -5.716353,
+                3.381992
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                176.876761,
+                246.783039
+              ],
+              "detectable_corrige": 46.368292,
+              "detectable_individuel": 38.050511,
+              "ecart": 211.8299,
+              "et": 13.589468,
+              "exclut_zero": true,
+              "individuel": [
+                185.376783,
+                238.283017
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                -0.021618,
+                0.842198
+              ],
+              "detectable_corrige": 0.571735,
+              "detectable_individuel": 0.46609,
+              "ecart": 0.41029,
+              "et": 0.166461,
+              "individuel": [
+                0.086078,
+                0.734502
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                0.200203,
+                0.642934
+              ],
+              "detectable_corrige": 0.293031,
+              "detectable_individuel": 0.238885,
+              "ecart": 0.421569,
+              "et": 0.085316,
+              "individuel": [
+                0.252677,
+                0.59046
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -0.03002,
+                0.28276
+              ],
+              "detectable_corrige": 0.20702,
+              "detectable_individuel": 0.168767,
+              "ecart": 0.12637,
+              "et": 0.060274,
+              "individuel": [
+                0.008062,
+                0.244678
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.125077,
+                0.074017
+              ],
+              "detectable_corrige": 0.131775,
+              "detectable_individuel": 0.107426,
+              "ecart": -0.02553,
+              "et": 0.038366,
+              "individuel": [
+                -0.101048,
+                0.049988
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.003169,
+                0.12587
+              ],
+              "detectable_corrige": 0.085407,
+              "detectable_individuel": 0.069626,
+              "ecart": 0.061351,
+              "et": 0.024866,
+              "individuel": [
+                0.013085,
+                0.109616
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.00677,
+                0.041773
+              ],
+              "detectable_corrige": 0.032129,
+              "detectable_individuel": 0.026192,
+              "ecart": 0.017502,
+              "et": 0.009354,
+              "individuel": [
+                -0.001092,
+                0.036095
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                0.010804,
+                0.273105
+              ],
+              "detectable_corrige": 0.17361,
+              "detectable_individuel": 0.14153,
+              "ecart": 0.141955,
+              "et": 0.050547,
+              "individuel": [
+                0.043376,
+                0.240534
+              ]
+            }
+          }
+        },
+        "bloc_6": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -54.180114,
+                -23.634285
+              ],
+              "detectable_corrige": 20.231282,
+              "detectable_individuel": 16.527892,
+              "ecart": -38.9072,
+              "et": 5.902818,
+              "exclut_zero": true,
+              "individuel": [
+                -50.490565,
+                -27.323834
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                790.907713,
+                918.370887
+              ],
+              "detectable_corrige": 84.422112,
+              "detectable_individuel": 68.968417,
+              "ecart": 854.6393,
+              "et": 24.631578,
+              "exclut_zero": true,
+              "individuel": [
+                805.888977,
+                903.389624
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                428.389799,
+                525.871489
+              ],
+              "detectable_corrige": 64.564611,
+              "detectable_individuel": 52.745885,
+              "ecart": 477.130644,
+              "et": 18.837816,
+              "exclut_zero": true,
+              "individuel": [
+                440.389757,
+                513.87153
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                82.281156,
+                126.11528
+              ],
+              "detectable_corrige": 29.032458,
+              "detectable_individuel": 23.717989,
+              "ecart": 104.198218,
+              "et": 8.47071,
+              "exclut_zero": true,
+              "individuel": [
+                87.469333,
+                120.927103
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -9.202262,
+                4.976348
+              ],
+              "detectable_corrige": 9.390855,
+              "detectable_individuel": 7.671834,
+              "ecart": -2.112957,
+              "et": 2.739941,
+              "exclut_zero": false,
+              "individuel": [
+                -7.449615,
+                3.223702
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -6.378568,
+                4.044206
+              ],
+              "detectable_corrige": 6.903269,
+              "detectable_individuel": 5.639607,
+              "ecart": -1.167181,
+              "et": 2.014145,
+              "exclut_zero": false,
+              "individuel": [
+                -5.092171,
+                2.757809
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                177.216702,
+                246.443099
+              ],
+              "detectable_corrige": 45.850409,
+              "detectable_individuel": 37.457368,
+              "ecart": 211.8299,
+              "et": 13.377632,
+              "exclut_zero": true,
+              "individuel": [
+                185.422102,
+                238.237699
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                0.006905,
+                0.813675
+              ],
+              "detectable_corrige": 0.533641,
+              "detectable_individuel": 0.434187,
+              "ecart": 0.41029,
+              "et": 0.155067,
+              "individuel": [
+                0.108354,
+                0.712226
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                0.209144,
+                0.633993
+              ],
+              "detectable_corrige": 0.281018,
+              "detectable_individuel": 0.228645,
+              "ecart": 0.421569,
+              "et": 0.081659,
+              "individuel": [
+                0.259863,
+                0.583274
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -0.022804,
+                0.275544
+              ],
+              "detectable_corrige": 0.197344,
+              "detectable_individuel": 0.160565,
+              "ecart": 0.12637,
+              "et": 0.057345,
+              "individuel": [
+                0.014056,
+                0.238683
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.148367,
+                0.097306
+              ],
+              "detectable_corrige": 0.162501,
+              "detectable_individuel": 0.132216,
+              "ecart": -0.02553,
+              "et": 0.04722,
+              "individuel": [
+                -0.118256,
+                0.067195
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.00916,
+                0.131861
+              ],
+              "detectable_corrige": 0.093279,
+              "detectable_individuel": 0.075895,
+              "ecart": 0.061351,
+              "et": 0.027105,
+              "individuel": [
+                0.008282,
+                0.114419
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.010898,
+                0.045901
+              ],
+              "detectable_corrige": 0.03757,
+              "detectable_individuel": 0.030568,
+              "ecart": 0.017502,
+              "et": 0.010917,
+              "individuel": [
+                -0.003871,
+                0.038874
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                0.013769,
+                0.27014
+              ],
+              "detectable_corrige": 0.169577,
+              "detectable_individuel": 0.137974,
+              "ecart": 0.141955,
+              "et": 0.049276,
+              "individuel": [
+                0.044914,
+                0.238995
+              ]
+            }
+          }
+        }
+      },
+      "debut_estimation": "1971-03-12",
+      "derniere_decision": "2012-12-20",
+      "estimateurs": {
+        "Corr. constante": {
+          "conditionnement_median": 242.608219,
+          "cout_annuel": 0.184535,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 3.581504,
+          "rotation": 184.535364,
+          "rotation_moteur": 182.848676,
+          "volatilite": 11.434066,
+          "volatilite_moteur": 11.441402
+        },
+        "EWMA λ=0.94": {
+          "conditionnement_median": 7235.623686,
+          "cout_annuel": 1.078082,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.102899,
+          "rotation": 1078.081864,
+          "rotation_moteur": 1076.490724,
+          "volatilite": 11.445344,
+          "volatilite_moteur": 11.459396
+        },
+        "EWMA λ=0.97": {
+          "conditionnement_median": 1891.022714,
+          "cout_annuel": 0.700573,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.062184,
+          "rotation": 700.573207,
+          "rotation_moteur": 698.61334,
+          "volatilite": 11.150146,
+          "volatilite_moteur": 11.159821
+        },
+        "Empirique": {
+          "conditionnement_median": 857.214422,
+          "cout_annuel": 0.223443,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 3.850453,
+          "rotation": 223.442563,
+          "rotation_moteur": 220.204015,
+          "volatilite": 11.023776,
+          "volatilite_moteur": 11.034416
+        },
+        "IEWMA": {
+          "conditionnement_median": 896.890061,
+          "cout_annuel": 0.327641,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 3.94836,
+          "rotation": 327.640781,
+          "rotation_moteur": 324.12921,
+          "volatilite": 10.998246,
+          "volatilite_moteur": 11.006322
+        },
+        "Ledoit-Wolf": {
+          "conditionnement_median": 435.025606,
+          "cout_annuel": 0.22133,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.612384,
+          "rotation": 221.329607,
+          "rotation_moteur": 217.106826,
+          "volatilite": 11.085126,
+          "volatilite_moteur": 11.09949
+        },
+        "OAS": {
+          "conditionnement_median": 517.039083,
+          "cout_annuel": 0.222275,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.330091,
+          "rotation": 222.275383,
+          "rotation_moteur": 218.718908,
+          "volatilite": 11.041277,
+          "volatilite_moteur": 11.053269
+        },
+        "Rolling-120": {
+          "conditionnement_median": 1440.604723,
+          "cout_annuel": 0.435272,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.046786,
+          "rotation": 435.272463,
+          "rotation_moteur": 434.683161,
+          "volatilite": 11.16573,
+          "volatilite_moteur": 11.179812
+        }
+      },
+      "fenetres": 491,
+      "premiere_decision": "1972-03-09",
+      "repere_1_sur_n": {
+        "rotation": 38.988274,
+        "rotation_moteur": 0.0,
+        "volatilite": 16.50904,
+        "volatilite_moteur": 16.551889
+      },
+      "role": "descriptif"
+    },
+    "D_depuis": {
+      "actifs": 49,
+      "comparaisons": {
+        "bloc_1": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -92.355138,
+                -42.892917
+              ],
+              "detectable_corrige": 32.714207,
+              "detectable_individuel": 26.61032,
+              "ecart": -67.624027,
+              "et": 9.503686,
+              "exclut_zero": true,
+              "individuel": [
+                -86.024254,
+                -49.2238
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                935.125275,
+                1088.371223
+              ],
+              "detectable_corrige": 101.35654,
+              "detectable_individuel": 82.445222,
+              "ecart": 1011.748249,
+              "et": 29.444722,
+              "exclut_zero": true,
+              "individuel": [
+                954.236994,
+                1069.259504
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                521.668153,
+                648.800425
+              ],
+              "detectable_corrige": 84.085011,
+              "detectable_individuel": 68.396251,
+              "ecart": 585.234289,
+              "et": 24.427233,
+              "exclut_zero": true,
+              "individuel": [
+                537.840819,
+                632.627759
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                89.228933,
+                170.392484
+              ],
+              "detectable_corrige": 53.681398,
+              "detectable_individuel": 43.665409,
+              "ecart": 129.810708,
+              "et": 15.594789,
+              "exclut_zero": true,
+              "individuel": [
+                99.246589,
+                160.374827
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -30.458306,
+                -11.634825
+              ],
+              "detectable_corrige": 12.44981,
+              "detectable_individuel": 10.126898,
+              "ecart": -21.046566,
+              "et": 3.616749,
+              "exclut_zero": true,
+              "individuel": [
+                -28.170014,
+                -13.923118
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -18.925991,
+                -8.899829
+              ],
+              "detectable_corrige": 6.631282,
+              "detectable_individuel": 5.394003,
+              "ecart": -13.91291,
+              "et": 1.92643,
+              "exclut_zero": true,
+              "individuel": [
+                -17.71764,
+                -10.10818
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                197.247364,
+                302.952045
+              ],
+              "detectable_corrige": 69.912849,
+              "detectable_individuel": 56.868361,
+              "ecart": 250.099705,
+              "et": 20.310129,
+              "exclut_zero": true,
+              "individuel": [
+                210.575637,
+                289.623772
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                0.123063,
+                0.984762
+              ],
+              "detectable_corrige": 0.585116,
+              "detectable_individuel": 0.514222,
+              "ecart": 0.553913,
+              "et": 0.183651,
+              "individuel": [
+                0.206097,
+                0.901728
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                -0.121842,
+                0.655262
+              ],
+              "detectable_corrige": 0.527674,
+              "detectable_individuel": 0.46374,
+              "ecart": 0.26671,
+              "et": 0.165621,
+              "individuel": [
+                -0.052464,
+                0.585883
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -0.440607,
+                0.322605
+              ],
+              "detectable_corrige": 0.518241,
+              "detectable_individuel": 0.45545,
+              "ecart": -0.059001,
+              "et": 0.162661,
+              "individuel": [
+                -0.366323,
+                0.248321
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.379353,
+                -0.005351
+              ],
+              "detectable_corrige": 0.253957,
+              "detectable_individuel": 0.223187,
+              "ecart": -0.192352,
+              "et": 0.07971,
+              "individuel": [
+                -0.343739,
+                -0.040965
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.087492,
+                0.008868
+              ],
+              "detectable_corrige": 0.065431,
+              "detectable_individuel": 0.057503,
+              "ecart": -0.039312,
+              "et": 0.020537,
+              "individuel": [
+                -0.079193,
+                0.00057
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.064636,
+                -0.000804
+              ],
+              "detectable_corrige": 0.043343,
+              "detectable_individuel": 0.038092,
+              "ecart": -0.03272,
+              "et": 0.013604,
+              "individuel": [
+                -0.058597,
+                -0.006843
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                -0.460813,
+                0.205957
+              ],
+              "detectable_corrige": 0.452754,
+              "detectable_individuel": 0.397898,
+              "ecart": -0.127428,
+              "et": 0.142106,
+              "individuel": [
+                -0.395252,
+                0.140397
+              ]
+            }
+          }
+        },
+        "bloc_12": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -97.915727,
+                -37.332328
+              ],
+              "detectable_corrige": 40.095657,
+              "detectable_individuel": 32.679859,
+              "ecart": -67.624027,
+              "et": 11.671378,
+              "exclut_zero": true,
+              "individuel": [
+                -90.750482,
+                -44.497573
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                906.451575,
+                1117.044923
+              ],
+              "detectable_corrige": 139.376113,
+              "detectable_individuel": 113.598132,
+              "ecart": 1011.748249,
+              "et": 40.570761,
+              "exclut_zero": true,
+              "individuel": [
+                931.171805,
+                1092.324693
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                500.818514,
+                669.650065
+              ],
+              "detectable_corrige": 111.737078,
+              "detectable_individuel": 91.07101,
+              "ecart": 585.234289,
+              "et": 32.525361,
+              "exclut_zero": true,
+              "individuel": [
+                521.586611,
+                648.881967
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                73.987564,
+                185.633853
+              ],
+              "detectable_corrige": 73.890396,
+              "detectable_individuel": 60.224171,
+              "ecart": 129.810708,
+              "et": 21.508633,
+              "exclut_zero": true,
+              "individuel": [
+                87.752675,
+                171.868742
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -32.501471,
+                -9.59166
+              ],
+              "detectable_corrige": 15.162304,
+              "detectable_individuel": 12.357996,
+              "ecart": -21.046566,
+              "et": 4.41357,
+              "exclut_zero": true,
+              "individuel": [
+                -29.670146,
+                -12.422986
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -20.241793,
+                -7.584027
+              ],
+              "detectable_corrige": 8.377236,
+              "detectable_individuel": 6.827844,
+              "ecart": -13.91291,
+              "et": 2.438516,
+              "exclut_zero": true,
+              "individuel": [
+                -18.660575,
+                -9.165244
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                207.17251,
+                293.026899
+              ],
+              "detectable_corrige": 56.820651,
+              "detectable_individuel": 46.311521,
+              "ecart": 250.099705,
+              "et": 16.539829,
+              "exclut_zero": true,
+              "individuel": [
+                217.673718,
+                282.525692
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                0.22128,
+                0.886545
+              ],
+              "detectable_corrige": 0.449415,
+              "detectable_individuel": 0.389277,
+              "ecart": 0.553913,
+              "et": 0.139028,
+              "individuel": [
+                0.278961,
+                0.828865
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                -0.165588,
+                0.699007
+              ],
+              "detectable_corrige": 0.584072,
+              "detectable_individuel": 0.505915,
+              "ecart": 0.26671,
+              "et": 0.180684,
+              "individuel": [
+                -0.076061,
+                0.609481
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -0.422209,
+                0.304207
+              ],
+              "detectable_corrige": 0.490726,
+              "detectable_individuel": 0.42506,
+              "ecart": -0.059001,
+              "et": 0.151807,
+              "individuel": [
+                -0.34101,
+                0.223008
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.413429,
+                0.028725
+              ],
+              "detectable_corrige": 0.298695,
+              "detectable_individuel": 0.258725,
+              "ecart": -0.192352,
+              "et": 0.092402,
+              "individuel": [
+                -0.368964,
+                -0.01574
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.065459,
+                -0.013164
+              ],
+              "detectable_corrige": 0.035327,
+              "detectable_individuel": 0.0306,
+              "ecart": -0.039312,
+              "et": 0.010929,
+              "individuel": [
+                -0.060615,
+                -0.018008
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.057274,
+                -0.008167
+              ],
+              "detectable_corrige": 0.033174,
+              "detectable_individuel": 0.028735,
+              "ecart": -0.03272,
+              "et": 0.010262,
+              "individuel": [
+                -0.052094,
+                -0.013347
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                -0.401124,
+                0.146269
+              ],
+              "detectable_corrige": 0.369788,
+              "detectable_individuel": 0.320305,
+              "ecart": -0.127428,
+              "et": 0.114395,
+              "individuel": [
+                -0.337037,
+                0.082182
+              ]
+            }
+          }
+        },
+        "bloc_6": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -99.031306,
+                -36.216749
+              ],
+              "detectable_corrige": 41.575611,
+              "detectable_individuel": 33.894442,
+              "ecart": -67.624027,
+              "et": 12.105158,
+              "exclut_zero": true,
+              "individuel": [
+                -91.199977,
+                -44.048077
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                921.419896,
+                1102.076601
+              ],
+              "detectable_corrige": 119.572807,
+              "detectable_individuel": 97.481516,
+              "ecart": 1011.748249,
+              "et": 34.814827,
+              "exclut_zero": true,
+              "individuel": [
+                943.643079,
+                1079.853419
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                507.835042,
+                662.633537
+              ],
+              "detectable_corrige": 102.457811,
+              "detectable_individuel": 83.528547,
+              "ecart": 585.234289,
+              "et": 29.831624,
+              "exclut_zero": true,
+              "individuel": [
+                526.87308,
+                643.595499
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                79.268304,
+                180.353113
+              ],
+              "detectable_corrige": 66.905872,
+              "detectable_individuel": 54.544892,
+              "ecart": 129.810708,
+              "et": 19.480318,
+              "exclut_zero": true,
+              "individuel": [
+                91.796373,
+                167.825044
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -32.128724,
+                -9.964407
+              ],
+              "detectable_corrige": 14.670087,
+              "detectable_individuel": 11.959762,
+              "ecart": -21.046566,
+              "et": 4.271344,
+              "exclut_zero": true,
+              "individuel": [
+                -29.317206,
+                -12.775925
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -19.918164,
+                -7.907655
+              ],
+              "detectable_corrige": 7.949499,
+              "detectable_individuel": 6.480815,
+              "ecart": -13.91291,
+              "et": 2.314577,
+              "exclut_zero": true,
+              "individuel": [
+                -18.438887,
+                -9.386933
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                187.820506,
+                312.378904
+              ],
+              "detectable_corrige": 82.442539,
+              "detectable_individuel": 67.211131,
+              "ecart": 250.099705,
+              "et": 24.003976,
+              "exclut_zero": true,
+              "individuel": [
+                203.166086,
+                297.033323
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                0.152871,
+                0.954954
+              ],
+              "detectable_corrige": 0.540393,
+              "detectable_individuel": 0.464505,
+              "ecart": 0.553913,
+              "et": 0.165895,
+              "individuel": [
+                0.233267,
+                0.874558
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                -0.134647,
+                0.668066
+              ],
+              "detectable_corrige": 0.540817,
+              "detectable_individuel": 0.46487,
+              "ecart": 0.26671,
+              "et": 0.166025,
+              "individuel": [
+                -0.057799,
+                0.591219
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -0.409076,
+                0.291075
+              ],
+              "detectable_corrige": 0.471718,
+              "detectable_individuel": 0.405474,
+              "ecart": -0.059001,
+              "et": 0.144812,
+              "individuel": [
+                -0.340018,
+                0.222016
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.404999,
+                0.020295
+              ],
+              "detectable_corrige": 0.286536,
+              "detectable_individuel": 0.246297,
+              "ecart": -0.192352,
+              "et": 0.087963,
+              "individuel": [
+                -0.360813,
+                -0.023891
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.073673,
+                -0.004951
+              ],
+              "detectable_corrige": 0.0463,
+              "detectable_individuel": 0.039798,
+              "ecart": -0.039312,
+              "et": 0.014214,
+              "individuel": [
+                -0.067371,
+                -0.011252
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.059332,
+                -0.006108
+              ],
+              "detectable_corrige": 0.035859,
+              "detectable_individuel": 0.030823,
+              "ecart": -0.03272,
+              "et": 0.011008,
+              "individuel": [
+                -0.054021,
+                -0.011419
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                -0.419291,
+                0.164436
+              ],
+              "detectable_corrige": 0.393278,
+              "detectable_individuel": 0.33805,
+              "ecart": -0.127428,
+              "et": 0.120732,
+              "individuel": [
+                -0.355744,
+                0.100889
+              ]
+            }
+          }
+        }
+      },
+      "debut_estimation": "2012-01-20",
+      "derniere_decision": "2026-10-02",
+      "estimateurs": {
+        "Corr. constante": {
+          "conditionnement_median": 163.819234,
+          "cout_annuel": 0.253811,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 6.04761,
+          "rotation": 253.81098,
+          "rotation_moteur": 257.655657,
+          "volatilite": 13.725512,
+          "volatilite_moteur": 13.751638
+        },
+        "EWMA λ=0.94": {
+          "conditionnement_median": 8090.219848,
+          "cout_annuel": 1.333183,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 5.36029,
+          "rotation": 1333.183256,
+          "rotation_moteur": 1333.533303,
+          "volatilite": 13.438309,
+          "volatilite_moteur": 13.460784
+        },
+        "EWMA λ=0.97": {
+          "conditionnement_median": 1971.050226,
+          "cout_annuel": 0.906669,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 5.752456,
+          "rotation": 906.669296,
+          "rotation_moteur": 907.498238,
+          "volatilite": 13.112598,
+          "volatilite_moteur": 13.139805
+        },
+        "Empirique": {
+          "conditionnement_median": 892.786594,
+          "cout_annuel": 0.321435,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 6.14762,
+          "rotation": 321.435007,
+          "rotation_moteur": 323.549846,
+          "volatilite": 13.171599,
+          "volatilite_moteur": 13.206209
+        },
+        "IEWMA": {
+          "conditionnement_median": 923.556236,
+          "cout_annuel": 0.451246,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 6.133015,
+          "rotation": 451.245715,
+          "rotation_moteur": 453.238141,
+          "volatilite": 12.979247,
+          "volatilite_moteur": 13.015447
+        },
+        "Ledoit-Wolf": {
+          "conditionnement_median": 433.966998,
+          "cout_annuel": 0.300388,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 7.079061,
+          "rotation": 300.388441,
+          "rotation_moteur": 302.357879,
+          "volatilite": 13.132287,
+          "volatilite_moteur": 13.166222
+        },
+        "OAS": {
+          "conditionnement_median": 536.624528,
+          "cout_annuel": 0.307522,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 6.687919,
+          "rotation": 307.522097,
+          "rotation_moteur": 309.41884,
+          "volatilite": 13.138879,
+          "volatilite_moteur": 13.173243
+        },
+        "Rolling-120": {
+          "conditionnement_median": 1613.866992,
+          "cout_annuel": 0.571535,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 5.857941,
+          "rotation": 571.534712,
+          "rotation_moteur": 572.125287,
+          "volatilite": 13.044171,
+          "volatilite_moteur": 13.073265
+        }
+      },
+      "fenetres": 165,
+      "premiere_decision": "2013-01-23",
+      "repere_1_sur_n": {
+        "rotation": 41.417141,
+        "rotation_moteur": 0.0,
+        "volatilite": 17.308972,
+        "volatilite_moteur": 17.367073
+      },
+      "role": "descriptif"
+    },
+    "P": {
+      "actifs": 49,
+      "comparaisons": {
+        "bloc_1": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -56.718391,
+                -35.564028
+              ],
+              "detectable_corrige": 13.972505,
+              "detectable_individuel": 11.317745,
+              "ecart": -46.14121,
+              "et": 4.042052,
+              "exclut_zero": true,
+              "individuel": [
+                -54.156447,
+                -38.125972
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                851.617326,
+                936.815402
+              ],
+              "detectable_corrige": 56.273524,
+              "detectable_individuel": 45.581619,
+              "ecart": 894.216364,
+              "et": 16.27915,
+              "exclut_zero": true,
+              "individuel": [
+                862.175648,
+                926.257079
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                471.616424,
+                537.109296
+              ],
+              "detectable_corrige": 43.258191,
+              "detectable_individuel": 35.039185,
+              "ecart": 504.36286,
+              "et": 12.513995,
+              "exclut_zero": true,
+              "individuel": [
+                479.789421,
+                528.936299
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                93.799387,
+                127.501052
+              ],
+              "detectable_corrige": 22.260027,
+              "detectable_individuel": 18.030647,
+              "ecart": 110.650219,
+              "et": 6.439517,
+              "exclut_zero": true,
+              "individuel": [
+                97.931557,
+                123.368881
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -11.67527,
+                -2.089714
+              ],
+              "detectable_corrige": 6.331281,
+              "detectable_individuel": 5.128345,
+              "ecart": -6.882492,
+              "et": 1.831552,
+              "exclut_zero": true,
+              "individuel": [
+                -10.472864,
+                -3.29212
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -7.328171,
+                -1.427703
+              ],
+              "detectable_corrige": 3.897272,
+              "detectable_individuel": 3.156795,
+              "ecart": -4.377937,
+              "et": 1.127427,
+              "exclut_zero": true,
+              "individuel": [
+                -6.568667,
+                -2.187207
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                196.889018,
+                246.051753
+              ],
+              "detectable_corrige": 32.472099,
+              "detectable_individuel": 26.302438,
+              "ecart": 221.470385,
+              "et": 9.393728,
+              "exclut_zero": true,
+              "individuel": [
+                202.979893,
+                239.960877
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                0.196932,
+                0.703195
+              ],
+              "detectable_corrige": 0.335396,
+              "detectable_individuel": 0.274215,
+              "ecart": 0.450064,
+              "et": 0.097934,
+              "individuel": [
+                0.257407,
+                0.642721
+              ],
+              "verdict": "on ne peut pas conclure ; sens établi, importance non établie"
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                0.182996,
+                0.569986
+              ],
+              "detectable_corrige": 0.256379,
+              "detectable_individuel": 0.209612,
+              "ecart": 0.376491,
+              "et": 0.074861,
+              "individuel": [
+                0.228486,
+                0.524496
+              ],
+              "verdict": "on ne peut pas conclure ; sens établi, importance non établie"
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -0.098201,
+                0.24497
+              ],
+              "detectable_corrige": 0.227348,
+              "detectable_individuel": 0.185877,
+              "ecart": 0.073384,
+              "et": 0.066385,
+              "individuel": [
+                -0.057343,
+                0.204111
+              ],
+              "verdict": "négligeable"
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.200796,
+                0.055081
+              ],
+              "detectable_corrige": 0.169517,
+              "detectable_individuel": 0.138595,
+              "ecart": -0.072858,
+              "et": 0.049498,
+              "individuel": [
+                -0.169105,
+                0.023389
+              ],
+              "verdict": "négligeable"
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.023339,
+                0.08835
+              ],
+              "detectable_corrige": 0.073994,
+              "detectable_individuel": 0.060496,
+              "ecart": 0.032506,
+              "et": 0.021606,
+              "individuel": [
+                -0.010044,
+                0.075055
+              ],
+              "verdict": "négligeable"
+            },
+            "OAS": {
+              "corrige": [
+                -0.021937,
+                0.028192
+              ],
+              "detectable_corrige": 0.03321,
+              "detectable_individuel": 0.027152,
+              "ecart": 0.003128,
+              "et": 0.009697,
+              "individuel": [
+                -0.015826,
+                0.022081
+              ],
+              "verdict": "négligeable"
+            },
+            "Rolling-120": {
+              "corrige": [
+                -0.077744,
+                0.208405
+              ],
+              "detectable_corrige": 0.189572,
+              "detectable_individuel": 0.154992,
+              "ecart": 0.06533,
+              "et": 0.055354,
+              "individuel": [
+                -0.041535,
+                0.172196
+              ],
+              "verdict": "négligeable"
+            }
+          }
+        },
+        "bloc_12": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -61.624582,
+                -30.657837
+              ],
+              "detectable_corrige": 20.511156,
+              "detectable_individuel": 16.759279,
+              "ecart": -46.14121,
+              "et": 5.985457,
+              "exclut_zero": true,
+              "individuel": [
+                -57.941256,
+                -34.341163
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                827.844059,
+                960.588668
+              ],
+              "detectable_corrige": 87.924818,
+              "detectable_individuel": 71.841711,
+              "ecart": 894.216364,
+              "et": 25.657754,
+              "exclut_zero": true,
+              "individuel": [
+                843.965982,
+                944.466746
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                453.600956,
+                555.124764
+              ],
+              "detectable_corrige": 67.245384,
+              "detectable_individuel": 54.944936,
+              "ecart": 504.36286,
+              "et": 19.623191,
+              "exclut_zero": true,
+              "individuel": [
+                466.171027,
+                542.554693
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                86.824832,
+                134.475606
+              ],
+              "detectable_corrige": 31.562002,
+              "detectable_individuel": 25.788717,
+              "ecart": 110.650219,
+              "et": 9.210256,
+              "exclut_zero": true,
+              "individuel": [
+                92.496409,
+                128.80403
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -14.039616,
+                0.274632
+              ],
+              "detectable_corrige": 9.481196,
+              "detectable_individuel": 7.746906,
+              "ecart": -6.882492,
+              "et": 2.766752,
+              "exclut_zero": false,
+              "individuel": [
+                -12.286202,
+                -1.478782
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -9.490202,
+                0.734328
+              ],
+              "detectable_corrige": 6.772328,
+              "detectable_individuel": 5.533541,
+              "ecart": -4.377937,
+              "et": 1.976265,
+              "exclut_zero": false,
+              "individuel": [
+                -8.24667,
+                -0.509204
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                192.489391,
+                250.451379
+              ],
+              "detectable_corrige": 38.391746,
+              "detectable_individuel": 31.369172,
+              "ecart": 221.470385,
+              "et": 11.203276,
+              "exclut_zero": true,
+              "individuel": [
+                199.602332,
+                243.338438
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                0.125533,
+                0.774595
+              ],
+              "detectable_corrige": 0.430593,
+              "detectable_individuel": 0.35354,
+              "ecart": 0.450064,
+              "et": 0.126264,
+              "individuel": [
+                0.204489,
+                0.695639
+              ],
+              "verdict": "on ne peut pas conclure ; sens établi, importance non établie"
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                0.163756,
+                0.589226
+              ],
+              "detectable_corrige": 0.28226,
+              "detectable_individuel": 0.23175,
+              "ecart": 0.376491,
+              "et": 0.082768,
+              "individuel": [
+                0.216329,
+                0.536652
+              ],
+              "verdict": "on ne peut pas conclure ; sens établi, importance non établie"
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -0.093632,
+                0.2404
+              ],
+              "detectable_corrige": 0.221599,
+              "detectable_individuel": 0.181945,
+              "ecart": 0.073384,
+              "et": 0.06498,
+              "individuel": [
+                -0.052423,
+                0.199191
+              ],
+              "verdict": "négligeable"
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.181626,
+                0.03591
+              ],
+              "detectable_corrige": 0.144315,
+              "detectable_individuel": 0.11849,
+              "ecart": -0.072858,
+              "et": 0.042318,
+              "individuel": [
+                -0.154802,
+                0.009086
+              ],
+              "verdict": "négligeable"
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.020037,
+                0.085049
+              ],
+              "detectable_corrige": 0.069715,
+              "detectable_individuel": 0.05724,
+              "ecart": 0.032506,
+              "et": 0.020443,
+              "individuel": [
+                -0.007562,
+                0.072574
+              ],
+              "verdict": "négligeable"
+            },
+            "OAS": {
+              "corrige": [
+                -0.019236,
+                0.025491
+              ],
+              "detectable_corrige": 0.029673,
+              "detectable_individuel": 0.024363,
+              "ecart": 0.003128,
+              "et": 0.008701,
+              "individuel": [
+                -0.01388,
+                0.020135
+              ],
+              "verdict": "négligeable"
+            },
+            "Rolling-120": {
+              "corrige": [
+                -0.078313,
+                0.208974
+              ],
+              "detectable_corrige": 0.190588,
+              "detectable_individuel": 0.156483,
+              "ecart": 0.06533,
+              "et": 0.055887,
+              "individuel": [
+                -0.04389,
+                0.174551
+              ],
+              "verdict": "négligeable"
+            }
+          }
+        },
+        "bloc_6": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -60.225016,
+                -32.057403
+              ],
+              "detectable_corrige": 18.684846,
+              "detectable_individuel": 15.336798,
+              "ecart": -46.14121,
+              "et": 5.477428,
+              "exclut_zero": true,
+              "individuel": [
+                -56.817624,
+                -35.464795
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                838.483752,
+                949.948975
+              ],
+              "detectable_corrige": 73.939902,
+              "detectable_individuel": 60.690967,
+              "ecart": 894.216364,
+              "et": 21.675345,
+              "exclut_zero": true,
+              "individuel": [
+                851.935336,
+                936.497391
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                461.354546,
+                547.371173
+              ],
+              "detectable_corrige": 57.058702,
+              "detectable_individuel": 46.834628,
+              "ecart": 504.36286,
+              "et": 16.726653,
+              "exclut_zero": true,
+              "individuel": [
+                471.663926,
+                537.061794
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                89.82715,
+                131.473288
+              ],
+              "detectable_corrige": 27.625759,
+              "detectable_individuel": 22.675632,
+              "ecart": 110.650219,
+              "et": 8.09844,
+              "exclut_zero": true,
+              "individuel": [
+                94.926408,
+                126.374031
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -13.051393,
+                -0.71359
+              ],
+              "detectable_corrige": 8.18422,
+              "detectable_individuel": 6.717729,
+              "ecart": -6.882492,
+              "et": 2.399189,
+              "exclut_zero": true,
+              "individuel": [
+                -11.599731,
+                -2.165252
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -8.712653,
+                -0.043221
+              ],
+              "detectable_corrige": 5.750825,
+              "detectable_individuel": 4.720362,
+              "ecart": -4.377937,
+              "et": 1.685844,
+              "exclut_zero": true,
+              "individuel": [
+                -7.705212,
+                -1.050662
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                191.238543,
+                251.702228
+              ],
+              "detectable_corrige": 40.108285,
+              "detectable_individuel": 32.921475,
+              "ecart": 221.470385,
+              "et": 11.75767,
+              "exclut_zero": true,
+              "individuel": [
+                198.542214,
+                244.398556
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                0.133349,
+                0.766779
+              ],
+              "detectable_corrige": 0.419694,
+              "detectable_individuel": 0.343262,
+              "ecart": 0.450064,
+              "et": 0.122594,
+              "individuel": [
+                0.212189,
+                0.687939
+              ],
+              "verdict": "on ne peut pas conclure ; sens établi, importance non établie"
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                0.175873,
+                0.577108
+              ],
+              "detectable_corrige": 0.265848,
+              "detectable_individuel": 0.217433,
+              "ecart": 0.376491,
+              "et": 0.077655,
+              "individuel": [
+                0.224291,
+                0.528691
+              ],
+              "verdict": "on ne peut pas conclure ; sens établi, importance non établie"
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -0.085132,
+                0.2319
+              ],
+              "detectable_corrige": 0.210057,
+              "detectable_individuel": 0.171803,
+              "ecart": 0.073384,
+              "et": 0.061358,
+              "individuel": [
+                -0.047199,
+                0.193967
+              ],
+              "verdict": "négligeable"
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.190561,
+                0.044846
+              ],
+              "detectable_corrige": 0.155974,
+              "detectable_individuel": 0.127569,
+              "ecart": -0.072858,
+              "et": 0.04556,
+              "individuel": [
+                -0.162638,
+                0.016922
+              ],
+              "verdict": "négligeable"
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.023215,
+                0.088226
+              ],
+              "detectable_corrige": 0.073838,
+              "detectable_individuel": 0.060391,
+              "ecart": 0.032506,
+              "et": 0.021568,
+              "individuel": [
+                -0.009615,
+                0.074626
+              ],
+              "verdict": "négligeable"
+            },
+            "OAS": {
+              "corrige": [
+                -0.02123,
+                0.027485
+              ],
+              "detectable_corrige": 0.032278,
+              "detectable_individuel": 0.026399,
+              "ecart": 0.003128,
+              "et": 0.009428,
+              "individuel": [
+                -0.015382,
+                0.021637
+              ],
+              "verdict": "négligeable"
+            },
+            "Rolling-120": {
+              "corrige": [
+                -0.076309,
+                0.20697
+              ],
+              "detectable_corrige": 0.187693,
+              "detectable_individuel": 0.153512,
+              "ecart": 0.06533,
+              "et": 0.054826,
+              "individuel": [
+                -0.041999,
+                0.17266
+              ],
+              "verdict": "négligeable"
+            }
+          }
+        }
+      },
+      "debut_estimation": "1971-03-12",
+      "derniere_decision": "2026-10-02",
+      "estimateurs": {
+        "Corr. constante": {
+          "conditionnement_median": 225.192295,
+          "cout_annuel": 0.201986,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.20179,
+          "rotation": 201.986473,
+          "rotation_moteur": 201.693182,
+          "volatilite": 12.05106,
+          "volatilite_moteur": 12.063742
+        },
+        "EWMA λ=0.94": {
+          "conditionnement_median": 7329.58867,
+          "cout_annuel": 1.142344,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.419164,
+          "rotation": 1142.344046,
+          "rotation_moteur": 1141.241908,
+          "volatilite": 11.977487,
+          "volatilite_moteur": 11.99388
+        },
+        "EWMA λ=0.97": {
+          "conditionnement_median": 1909.229516,
+          "cout_annuel": 0.752491,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.487328,
+          "rotation": 752.490543,
+          "rotation_moteur": 751.2332,
+          "volatilite": 11.674381,
+          "volatilite_moteur": 11.688986
+        },
+        "Empirique": {
+          "conditionnement_median": 870.556444,
+          "cout_annuel": 0.248128,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.428247,
+          "rotation": 248.127683,
+          "rotation_moteur": 246.237698,
+          "volatilite": 11.600996,
+          "volatilite_moteur": 11.618451
+        },
+        "IEWMA": {
+          "conditionnement_median": 898.891593,
+          "cout_annuel": 0.358778,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.497854,
+          "rotation": 358.777902,
+          "rotation_moteur": 356.652834,
+          "volatilite": 11.528139,
+          "volatilite_moteur": 11.544162
+        },
+        "Ledoit-Wolf": {
+          "conditionnement_median": 434.551545,
+          "cout_annuel": 0.241245,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 5.232813,
+          "rotation": 241.245191,
+          "rotation_moteur": 238.582282,
+          "volatilite": 11.633502,
+          "volatilite_moteur": 11.653383
+        },
+        "OAS": {
+          "conditionnement_median": 524.351454,
+          "cout_annuel": 0.24375,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.923142,
+          "rotation": 243.749746,
+          "rotation_moteur": 241.566982,
+          "volatilite": 11.604124,
+          "volatilite_moteur": 11.622453
+        },
+        "Rolling-120": {
+          "conditionnement_median": 1462.080814,
+          "cout_annuel": 0.469598,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 4.502335,
+          "rotation": 469.598068,
+          "rotation_moteur": 469.305987,
+          "volatilite": 11.666327,
+          "volatilite_moteur": 11.684603
+        }
+      },
+      "fenetres": 656,
+      "fin_donnees": "2026-10-30",
+      "premiere_decision": "1972-03-09",
+      "repere_1_sur_n": {
+        "rotation": 39.600126,
+        "rotation_moteur": 0.0,
+        "volatilite": 16.713264,
+        "volatilite_moteur": 16.760081
+      },
+      "role": "principal"
+    },
+    "S1": {
+      "actifs": 49,
+      "comparaisons": {
+        "bloc_1": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -1091.65248,
+                -994.000756
+              ],
+              "detectable_corrige": 64.757468,
+              "detectable_individuel": 53.105354,
+              "ecart": -1042.826618,
+              "et": 18.966198,
+              "exclut_zero": true,
+              "individuel": [
+                -1079.818674,
+                -1005.834563
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                6863.427254,
+                7411.705692
+              ],
+              "detectable_corrige": 363.589316,
+              "detectable_individuel": 298.166989,
+              "ecart": 7137.566473,
+              "et": 106.48821,
+              "exclut_zero": true,
+              "individuel": [
+                6929.072222,
+                7346.060724
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                3124.222926,
+                3421.261148
+              ],
+              "detectable_corrige": 196.980067,
+              "detectable_individuel": 161.536522,
+              "ecart": 3272.742037,
+              "et": 57.691615,
+              "exclut_zero": true,
+              "individuel": [
+                3159.582415,
+                3385.90166
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                376.772664,
+                485.275955
+              ],
+              "detectable_corrige": 71.953655,
+              "detectable_individuel": 59.006697,
+              "ecart": 431.024309,
+              "et": 21.07382,
+              "exclut_zero": true,
+              "individuel": [
+                389.87095,
+                472.177668
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -399.753141,
+                -343.234586
+              ],
+              "detectable_corrige": 37.480122,
+              "detectable_individuel": 30.736148,
+              "ecart": -371.493863,
+              "et": 10.977196,
+              "exclut_zero": true,
+              "individuel": [
+                -392.805461,
+                -350.182266
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -271.159371,
+                -241.63229
+              ],
+              "detectable_corrige": 19.580801,
+              "detectable_individuel": 16.057536,
+              "ecart": -256.39583,
+              "et": 5.734834,
+              "exclut_zero": true,
+              "individuel": [
+                -267.501175,
+                -245.290486
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                1975.239901,
+                2177.235095
+              ],
+              "detectable_corrige": 133.952549,
+              "detectable_individuel": 109.84984,
+              "ecart": 2076.237498,
+              "et": 39.232086,
+              "exclut_zero": true,
+              "individuel": [
+                1999.951316,
+                2152.52368
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                1.839511,
+                2.673603
+              ],
+              "detectable_corrige": 0.550888,
+              "detectable_individuel": 0.446139,
+              "ecart": 2.256557,
+              "et": 0.159335,
+              "individuel": [
+                1.948882,
+                2.564231
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                4.398323,
+                5.896062
+              ],
+              "detectable_corrige": 0.989203,
+              "detectable_individuel": 0.801111,
+              "ecart": 5.147193,
+              "et": 0.286111,
+              "individuel": [
+                4.587445,
+                5.706941
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                1.410813,
+                2.473791
+              ],
+              "detectable_corrige": 0.702059,
+              "detectable_individuel": 0.568566,
+              "ecart": 1.942302,
+              "et": 0.203059,
+              "individuel": [
+                1.545349,
+                2.339255
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.260977,
+                0.13069
+              ],
+              "detectable_corrige": 0.258682,
+              "detectable_individuel": 0.209495,
+              "ecart": -0.065144,
+              "et": 0.07482,
+              "individuel": [
+                -0.21053,
+                0.080242
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.456228,
+                -0.217827
+              ],
+              "detectable_corrige": 0.157455,
+              "detectable_individuel": 0.127516,
+              "ecart": -0.337027,
+              "et": 0.045541,
+              "individuel": [
+                -0.425739,
+                -0.248316
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.315735,
+                -0.162411
+              ],
+              "detectable_corrige": 0.101266,
+              "detectable_individuel": 0.08201,
+              "ecart": -0.239073,
+              "et": 0.029289,
+              "individuel": [
+                -0.29601,
+                -0.182137
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                1.094994,
+                1.669602
+              ],
+              "detectable_corrige": 0.379508,
+              "detectable_individuel": 0.307347,
+              "ecart": 1.382298,
+              "et": 0.109767,
+              "individuel": [
+                1.167499,
+                1.597097
+              ]
+            }
+          }
+        },
+        "bloc_12": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -1150.978667,
+                -934.67457
+              ],
+              "detectable_corrige": 144.385543,
+              "detectable_individuel": 120.778315,
+              "ecart": -1042.826618,
+              "et": 43.135112,
+              "exclut_zero": true,
+              "individuel": [
+                -1127.230111,
+                -958.423125
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                6533.213403,
+                7741.919543
+              ],
+              "detectable_corrige": 806.825644,
+              "detectable_individuel": 674.90858,
+              "ecart": 7137.566473,
+              "et": 241.038779,
+              "exclut_zero": true,
+              "individuel": [
+                6672.049441,
+                7603.083505
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                2970.244853,
+                3575.239222
+              ],
+              "detectable_corrige": 403.840897,
+              "detectable_individuel": 337.812374,
+              "ecart": 3272.742037,
+              "et": 120.647276,
+              "exclut_zero": true,
+              "individuel": [
+                3036.488468,
+                3508.995607
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                355.906377,
+                506.142242
+              ],
+              "detectable_corrige": 100.284217,
+              "detectable_individuel": 83.887614,
+              "ecart": 431.024309,
+              "et": 29.959862,
+              "exclut_zero": true,
+              "individuel": [
+                372.01799,
+                490.030629
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -438.247727,
+                -304.74
+              ],
+              "detectable_corrige": 89.117987,
+              "detectable_individuel": 74.547078,
+              "ecart": -371.493863,
+              "et": 26.623956,
+              "exclut_zero": true,
+              "individuel": [
+                -423.783072,
+                -319.204655
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -291.590527,
+                -221.201133
+              ],
+              "detectable_corrige": 46.985753,
+              "detectable_individuel": 39.30352,
+              "ecart": -256.39583,
+              "et": 14.036971,
+              "exclut_zero": true,
+              "individuel": [
+                -283.895748,
+                -228.895913
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                1881.000626,
+                2271.47437
+              ],
+              "detectable_corrige": 260.645843,
+              "detectable_individuel": 218.029901,
+              "ecart": 2076.237498,
+              "et": 77.867822,
+              "exclut_zero": true,
+              "individuel": [
+                1925.361456,
+                2227.113541
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                1.661701,
+                2.851412
+              ],
+              "detectable_corrige": 0.789848,
+              "detectable_individuel": 0.649973,
+              "ecart": 2.256557,
+              "et": 0.232133,
+              "individuel": [
+                1.801699,
+                2.711414
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                4.176231,
+                6.118155
+              ],
+              "detectable_corrige": 1.28924,
+              "detectable_individuel": 1.060927,
+              "ecart": 5.147193,
+              "et": 0.378903,
+              "individuel": [
+                4.42008,
+                5.874306
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                1.394452,
+                2.490152
+              ],
+              "detectable_corrige": 0.727433,
+              "detectable_individuel": 0.598611,
+              "ecart": 1.942302,
+              "et": 0.21379,
+              "individuel": [
+                1.533019,
+                2.351584
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.262957,
+                0.132669
+              ],
+              "detectable_corrige": 0.262656,
+              "detectable_individuel": 0.216142,
+              "ecart": -0.065144,
+              "et": 0.077193,
+              "individuel": [
+                -0.214483,
+                0.084196
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.475307,
+                -0.198748
+              ],
+              "detectable_corrige": 0.183607,
+              "detectable_individuel": 0.151092,
+              "ecart": -0.337027,
+              "et": 0.053961,
+              "individuel": [
+                -0.442801,
+                -0.231254
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.318318,
+                -0.159828
+              ],
+              "detectable_corrige": 0.105222,
+              "detectable_individuel": 0.086588,
+              "ecart": -0.239073,
+              "et": 0.030924,
+              "individuel": [
+                -0.299396,
+                -0.17875
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                1.13036,
+                1.634236
+              ],
+              "detectable_corrige": 0.334522,
+              "detectable_individuel": 0.275281,
+              "ecart": 1.382298,
+              "et": 0.098315,
+              "individuel": [
+                1.187839,
+                1.576757
+              ]
+            }
+          }
+        },
+        "bloc_6": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -1127.87154,
+                -957.781697
+              ],
+              "detectable_corrige": 113.427796,
+              "detectable_individuel": 94.609582,
+              "ecart": -1042.826618,
+              "et": 33.789136,
+              "exclut_zero": true,
+              "individuel": [
+                -1109.273107,
+                -976.380129
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                6655.313851,
+                7619.819095
+              ],
+              "detectable_corrige": 643.199512,
+              "detectable_individuel": 536.489633,
+              "ecart": 7137.566473,
+              "et": 191.60344,
+              "exclut_zero": true,
+              "individuel": [
+                6761.588802,
+                7513.544144
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                3022.826028,
+                3522.658047
+              ],
+              "detectable_corrige": 333.322926,
+              "detectable_individuel": 278.023057,
+              "ecart": 3272.742037,
+              "et": 99.293949,
+              "exclut_zero": true,
+              "individuel": [
+                3078.925195,
+                3466.55888
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                362.729347,
+                499.319271
+              ],
+              "detectable_corrige": 91.087708,
+              "detectable_individuel": 75.975821,
+              "ecart": 431.024309,
+              "et": 27.134222,
+              "exclut_zero": true,
+              "individuel": [
+                377.588427,
+                484.460192
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -424.682049,
+                -318.305678
+              ],
+              "detectable_corrige": 70.9392,
+              "detectable_individuel": 59.170047,
+              "ecart": -371.493863,
+              "et": 21.13216,
+              "exclut_zero": true,
+              "individuel": [
+                -413.011176,
+                -329.976551
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -283.71825,
+                -229.07341
+              ],
+              "detectable_corrige": 36.440999,
+              "detectable_individuel": 30.395263,
+              "ecart": -256.39583,
+              "et": 10.855451,
+              "exclut_zero": true,
+              "individuel": [
+                -277.663774,
+                -235.127887
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                1917.796116,
+                2234.67888
+              ],
+              "detectable_corrige": 211.319576,
+              "detectable_individuel": 176.260647,
+              "ecart": 2076.237498,
+              "et": 62.950231,
+              "exclut_zero": true,
+              "individuel": [
+                1953.809951,
+                2198.665045
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                1.743747,
+                2.769366
+              ],
+              "detectable_corrige": 0.679317,
+              "detectable_individuel": 0.555026,
+              "ecart": 2.256557,
+              "et": 0.198223,
+              "individuel": [
+                1.869738,
+                2.643375
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                4.235472,
+                6.058914
+              ],
+              "detectable_corrige": 1.207754,
+              "detectable_individuel": 0.986777,
+              "ecart": 5.147193,
+              "et": 0.35242,
+              "individuel": [
+                4.468415,
+                5.82597
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                1.366174,
+                2.518429
+              ],
+              "detectable_corrige": 0.763195,
+              "detectable_individuel": 0.623556,
+              "ecart": 1.942302,
+              "et": 0.222699,
+              "individuel": [
+                1.514063,
+                2.37054
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.258315,
+                0.128027
+              ],
+              "detectable_corrige": 0.255893,
+              "detectable_individuel": 0.209074,
+              "ecart": -0.065144,
+              "et": 0.074669,
+              "individuel": [
+                -0.211852,
+                0.081564
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.473769,
+                -0.200286
+              ],
+              "detectable_corrige": 0.181141,
+              "detectable_individuel": 0.147998,
+              "ecart": -0.337027,
+              "et": 0.052857,
+              "individuel": [
+                -0.44126,
+                -0.232795
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.320359,
+                -0.157787
+              ],
+              "detectable_corrige": 0.10768,
+              "detectable_individuel": 0.087978,
+              "ecart": -0.239073,
+              "et": 0.031421,
+              "individuel": [
+                -0.300887,
+                -0.177259
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                1.10488,
+                1.659716
+              ],
+              "detectable_corrige": 0.367495,
+              "detectable_individuel": 0.300256,
+              "ecart": 1.382298,
+              "et": 0.107234,
+              "individuel": [
+                1.173351,
+                1.591245
+              ]
+            }
+          }
+        }
+      },
+      "debut_estimation": "1971-03-12",
+      "derniere_decision": "2026-10-02",
+      "estimateurs": {
+        "Corr. constante": {
+          "conditionnement_median": 225.192295,
+          "cout_annuel": 0.365774,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 3.852926,
+          "levier_brut_moyen": 2.482486,
+          "n_effectif_moyen": 3.676682,
+          "rotation": 365.774027,
+          "rotation_moteur": 319.295403,
+          "volatilite": 13.15547,
+          "volatilite_moteur": 13.036166
+        },
+        "EWMA λ=0.94": {
+          "conditionnement_median": 7329.58867,
+          "cout_annuel": 8.546167,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 41,
+          "fenetres_sans_controle_optimalite": 52,
+          "levier_brut_max": 18.207776,
+          "levier_brut_moyen": 7.153032,
+          "n_effectif_moyen": 0.636739,
+          "rotation": 8546.167118,
+          "rotation_moteur": 8482.968305,
+          "volatilite": 16.046106,
+          "volatilite_moteur": 15.939541
+        },
+        "EWMA λ=0.97": {
+          "conditionnement_median": 1909.229516,
+          "cout_annuel": 4.681343,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 18,
+          "fenetres_sans_controle_optimalite": 19,
+          "levier_brut_max": 13.993059,
+          "levier_brut_moyen": 5.266817,
+          "n_effectif_moyen": 1.066995,
+          "rotation": 4681.342682,
+          "rotation_moteur": 4639.393109,
+          "volatilite": 12.841215,
+          "volatilite_moteur": 12.742336
+        },
+        "Empirique": {
+          "conditionnement_median": 870.556444,
+          "cout_annuel": 1.408601,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 6,
+          "fenetres_sans_controle_optimalite": 8,
+          "levier_brut_max": 7.709111,
+          "levier_brut_moyen": 3.855782,
+          "n_effectif_moyen": 1.703783,
+          "rotation": 1408.600645,
+          "rotation_moteur": 1379.493695,
+          "volatilite": 10.898913,
+          "volatilite_moteur": 10.83783
+        },
+        "IEWMA": {
+          "conditionnement_median": 898.891593,
+          "cout_annuel": 1.839625,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 2,
+          "fenetres_sans_controle_optimalite": 3,
+          "levier_brut_max": 8.179038,
+          "levier_brut_moyen": 3.895711,
+          "n_effectif_moyen": 1.679423,
+          "rotation": 1839.624954,
+          "rotation_moteur": 1815.672658,
+          "volatilite": 10.833769,
+          "volatilite_moteur": 10.756594
+        },
+        "Ledoit-Wolf": {
+          "conditionnement_median": 434.551545,
+          "cout_annuel": 1.037107,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 5.261662,
+          "levier_brut_moyen": 3.20561,
+          "n_effectif_moyen": 2.664246,
+          "rotation": 1037.106782,
+          "rotation_moteur": 1014.480963,
+          "volatilite": 10.561886,
+          "volatilite_moteur": 10.510191
+        },
+        "OAS": {
+          "conditionnement_median": 524.351454,
+          "cout_annuel": 1.152205,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 1,
+          "levier_brut_max": 6.580754,
+          "levier_brut_moyen": 3.408787,
+          "n_effectif_moyen": 2.319558,
+          "rotation": 1152.204815,
+          "rotation_moteur": 1126.108906,
+          "volatilite": 10.65984,
+          "volatilite_moteur": 10.602258
+        },
+        "Rolling-120": {
+          "conditionnement_median": 1462.080814,
+          "cout_annuel": 3.484838,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 14,
+          "fenetres_sans_controle_optimalite": 14,
+          "levier_brut_max": 11.039932,
+          "levier_brut_moyen": 4.888106,
+          "n_effectif_moyen": 1.198967,
+          "rotation": 3484.838143,
+          "rotation_moteur": 3456.423625,
+          "volatilite": 12.281211,
+          "volatilite_moteur": 12.212282
+        }
+      },
+      "fenetres": 656,
+      "fin_donnees": "2026-10-30",
+      "premiere_decision": "1972-03-09",
+      "repere_1_sur_n": {
+        "rotation": 39.600126,
+        "rotation_moteur": 0.0,
+        "volatilite": 16.713264,
+        "volatilite_moteur": 16.760081
+      },
+      "role": "secondaire"
+    },
+    "S2": {
+      "actifs": 30,
+      "comparaisons": {
+        "bloc_1": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -18.650238,
+                3.379446
+              ],
+              "detectable_corrige": 14.492724,
+              "detectable_individuel": 11.592937,
+              "ecart": -7.635396,
+              "et": 4.140335,
+              "exclut_zero": false,
+              "individuel": [
+                -15.793637,
+                0.522845
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                662.359319,
+                763.431296
+              ],
+              "detectable_corrige": 66.492474,
+              "detectable_individuel": 53.188283,
+              "ecart": 712.895308,
+              "et": 18.995815,
+              "exclut_zero": true,
+              "individuel": [
+                675.544482,
+                750.246134
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                345.592095,
+                418.9837
+              ],
+              "detectable_corrige": 48.282318,
+              "detectable_individuel": 38.621719,
+              "ecart": 382.287897,
+              "et": 13.793471,
+              "exclut_zero": true,
+              "individuel": [
+                355.136683,
+                409.439112
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                74.321839,
+                111.025901
+              ],
+              "detectable_corrige": 24.146593,
+              "detectable_individuel": 19.315206,
+              "ecart": 92.67387,
+              "et": 6.898288,
+              "exclut_zero": true,
+              "individuel": [
+                79.225734,
+                106.122006
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -14.826614,
+                5.192826
+              ],
+              "detectable_corrige": 13.170239,
+              "detectable_individuel": 10.535063,
+              "ecart": -4.816894,
+              "et": 3.762523,
+              "exclut_zero": false,
+              "individuel": [
+                -12.211064,
+                2.577275
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -7.179278,
+                0.884232
+              ],
+              "detectable_corrige": 5.304762,
+              "detectable_individuel": 4.243355,
+              "ecart": -3.147523,
+              "et": 1.515484,
+              "exclut_zero": false,
+              "individuel": [
+                -6.118813,
+                -0.176234
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                148.174704,
+                201.517785
+              ],
+              "detectable_corrige": 35.092945,
+              "detectable_individuel": 28.07135,
+              "ecart": 174.846245,
+              "et": 10.025482,
+              "exclut_zero": true,
+              "individuel": [
+                155.253326,
+                194.439163
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                -0.696379,
+                1.050842
+              ],
+              "detectable_corrige": 1.174571,
+              "detectable_individuel": 1.003201,
+              "ecart": 0.177231,
+              "et": 0.358286,
+              "individuel": [
+                -0.495883,
+                0.850345
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                -1.308672,
+                10.181144
+              ],
+              "detectable_corrige": 7.72404,
+              "detectable_individuel": 6.597106,
+              "ecart": 4.436236,
+              "et": 2.356109,
+              "individuel": [
+                0.161481,
+                8.710991
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -1.297608,
+                4.456524
+              ],
+              "detectable_corrige": 3.868221,
+              "detectable_individuel": 3.303849,
+              "ecart": 1.579458,
+              "et": 1.179946,
+              "individuel": [
+                -0.459444,
+                3.61836
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.482989,
+                0.580554
+              ],
+              "detectable_corrige": 0.714968,
+              "detectable_individuel": 0.610655,
+              "ecart": 0.048782,
+              "et": 0.218091,
+              "individuel": [
+                -0.354337,
+                0.451901
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.12444,
+                0.179608
+              ],
+              "detectable_corrige": 0.204396,
+              "detectable_individuel": 0.174575,
+              "ecart": 0.027584,
+              "et": 0.062348,
+              "individuel": [
+                -0.095965,
+                0.151132
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.057407,
+                0.020824
+              ],
+              "detectable_corrige": 0.052591,
+              "detectable_individuel": 0.044918,
+              "ecart": -0.018291,
+              "et": 0.016042,
+              "individuel": [
+                -0.049887,
+                0.013304
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                -0.155655,
+                2.092879
+              ],
+              "detectable_corrige": 1.51158,
+              "detectable_individuel": 1.291041,
+              "ecart": 0.968612,
+              "et": 0.461086,
+              "individuel": [
+                0.076899,
+                1.860325
+              ]
+            }
+          }
+        },
+        "bloc_12": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -24.456437,
+                9.185646
+              ],
+              "detectable_corrige": 22.271381,
+              "detectable_individuel": 18.167799,
+              "ecart": -7.635396,
+              "et": 6.4885,
+              "exclut_zero": false,
+              "individuel": [
+                -20.418245,
+                5.147453
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                641.700215,
+                784.0904
+              ],
+              "detectable_corrige": 94.263666,
+              "detectable_individuel": 76.895245,
+              "ecart": 712.895308,
+              "et": 27.462588,
+              "exclut_zero": true,
+              "individuel": [
+                658.857993,
+                766.932622
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                332.824857,
+                431.750937
+              ],
+              "detectable_corrige": 65.490013,
+              "detectable_individuel": 53.423242,
+              "ecart": 382.287897,
+              "et": 19.079729,
+              "exclut_zero": true,
+              "individuel": [
+                345.133525,
+                419.442269
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                70.613796,
+                114.733944
+              ],
+              "detectable_corrige": 29.207961,
+              "detectable_individuel": 23.826289,
+              "ecart": 92.67387,
+              "et": 8.509389,
+              "exclut_zero": true,
+              "individuel": [
+                76.076646,
+                109.271094
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -18.265527,
+                8.631739
+              ],
+              "detectable_corrige": 17.806248,
+              "detectable_individuel": 14.525382,
+              "ecart": -4.816894,
+              "et": 5.187637,
+              "exclut_zero": false,
+              "individuel": [
+                -15.064156,
+                5.430368
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -10.156873,
+                3.861827
+              ],
+              "detectable_corrige": 9.280513,
+              "detectable_individuel": 7.570545,
+              "ecart": -3.147523,
+              "et": 2.703766,
+              "exclut_zero": false,
+              "individuel": [
+                -8.472656,
+                2.17761
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                143.997124,
+                205.695365
+              ],
+              "detectable_corrige": 40.844827,
+              "detectable_individuel": 33.31902,
+              "ecart": 174.846245,
+              "et": 11.89965,
+              "exclut_zero": true,
+              "individuel": [
+                151.392463,
+                198.300026
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                -0.666844,
+                1.021306
+              ],
+              "detectable_corrige": 1.135502,
+              "detectable_individuel": 0.971423,
+              "ecart": 0.177231,
+              "et": 0.346937,
+              "individuel": [
+                -0.496138,
+                0.850601
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                -1.133729,
+                10.006201
+              ],
+              "detectable_corrige": 7.493062,
+              "detectable_individuel": 6.410324,
+              "ecart": 4.436236,
+              "et": 2.289402,
+              "individuel": [
+                0.253516,
+                8.618955
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -1.18862,
+                4.347536
+              ],
+              "detectable_corrige": 3.723791,
+              "detectable_individuel": 3.185708,
+              "ecart": 1.579458,
+              "et": 1.137753,
+              "individuel": [
+                -0.410761,
+                3.569676
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.446419,
+                0.543983
+              ],
+              "detectable_corrige": 0.666175,
+              "detectable_individuel": 0.569914,
+              "ecart": 0.048782,
+              "et": 0.203541,
+              "individuel": [
+                -0.324885,
+                0.422449
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.131772,
+                0.18694
+              ],
+              "detectable_corrige": 0.214376,
+              "detectable_individuel": 0.183399,
+              "ecart": 0.027584,
+              "et": 0.0655,
+              "individuel": [
+                -0.099068,
+                0.154236
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.058317,
+                0.021734
+              ],
+              "detectable_corrige": 0.053845,
+              "detectable_individuel": 0.046064,
+              "ecart": -0.018291,
+              "et": 0.016451,
+              "individuel": [
+                -0.050202,
+                0.013619
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                -0.080064,
+                2.017288
+              ],
+              "detectable_corrige": 1.410744,
+              "detectable_individuel": 1.206893,
+              "ecart": 0.968612,
+              "et": 0.431033,
+              "individuel": [
+                0.151662,
+                1.785562
+              ]
+            }
+          }
+        },
+        "bloc_6": {
+          "rotation": {
+            "Corr. constante": {
+              "corrige": [
+                -22.714949,
+                7.444157
+              ],
+              "detectable_corrige": 19.928453,
+              "detectable_individuel": 16.163001,
+              "ecart": -7.635396,
+              "et": 5.7725,
+              "exclut_zero": false,
+              "individuel": [
+                -18.935947,
+                3.665155
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                646.932381,
+                778.858234
+              ],
+              "detectable_corrige": 87.173611,
+              "detectable_individuel": 70.702283,
+              "ecart": 712.895308,
+              "et": 25.250815,
+              "exclut_zero": true,
+              "individuel": [
+                663.362539,
+                762.428076
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                335.810221,
+                428.765573
+              ],
+              "detectable_corrige": 61.422788,
+              "detectable_individuel": 49.817041,
+              "ecart": 382.287897,
+              "et": 17.7918,
+              "exclut_zero": true,
+              "individuel": [
+                347.5879,
+                416.987894
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                71.925207,
+                113.422533
+              ],
+              "detectable_corrige": 27.420492,
+              "detectable_individuel": 22.23943,
+              "ecart": 92.67387,
+              "et": 7.942653,
+              "exclut_zero": true,
+              "individuel": [
+                77.092847,
+                108.254892
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -17.232747,
+                7.598958
+              ],
+              "detectable_corrige": 16.408227,
+              "detectable_individuel": 13.307916,
+              "ecart": -4.816894,
+              "et": 4.752827,
+              "exclut_zero": false,
+              "individuel": [
+                -14.022815,
+                4.389027
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -9.055765,
+                2.760718
+              ],
+              "detectable_corrige": 7.808064,
+              "detectable_individuel": 6.332741,
+              "ecart": -3.147523,
+              "et": 2.261693,
+              "exclut_zero": false,
+              "individuel": [
+                -7.600168,
+                1.305122
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                144.005524,
+                205.686965
+              ],
+              "detectable_corrige": 40.757698,
+              "detectable_individuel": 33.056589,
+              "ecart": 174.846245,
+              "et": 11.805925,
+              "exclut_zero": true,
+              "individuel": [
+                151.769956,
+                197.922533
+              ]
+            }
+          },
+          "volatilite": {
+            "Corr. constante": {
+              "corrige": [
+                -0.685766,
+                1.040228
+              ],
+              "detectable_corrige": 1.160379,
+              "detectable_individuel": 0.991273,
+              "ecart": 0.177231,
+              "et": 0.354026,
+              "individuel": [
+                -0.483349,
+                0.837812
+              ]
+            },
+            "EWMA λ=0.94": {
+              "corrige": [
+                -1.124015,
+                9.996487
+              ],
+              "detectable_corrige": 7.47627,
+              "detectable_individuel": 6.386727,
+              "ecart": 4.436236,
+              "et": 2.280974,
+              "individuel": [
+                0.260242,
+                8.61223
+              ]
+            },
+            "EWMA λ=0.97": {
+              "corrige": [
+                -1.201982,
+                4.360897
+              ],
+              "detectable_corrige": 3.739901,
+              "detectable_individuel": 3.194873,
+              "ecart": 1.579458,
+              "et": 1.141026,
+              "individuel": [
+                -0.417774,
+                3.57669
+              ]
+            },
+            "IEWMA": {
+              "corrige": [
+                -0.465425,
+                0.562989
+              ],
+              "detectable_corrige": 0.691398,
+              "detectable_individuel": 0.590639,
+              "ecart": 0.048782,
+              "et": 0.210942,
+              "individuel": [
+                -0.34125,
+                0.438815
+              ]
+            },
+            "Ledoit-Wolf": {
+              "corrige": [
+                -0.135868,
+                0.191036
+              ],
+              "detectable_corrige": 0.219776,
+              "detectable_individuel": 0.187748,
+              "ecart": 0.027584,
+              "et": 0.067053,
+              "individuel": [
+                -0.104048,
+                0.159216
+              ]
+            },
+            "OAS": {
+              "corrige": [
+                -0.059749,
+                0.023167
+              ],
+              "detectable_corrige": 0.055744,
+              "detectable_individuel": 0.04762,
+              "ecart": -0.018291,
+              "et": 0.017007,
+              "individuel": [
+                -0.051319,
+                0.014736
+              ]
+            },
+            "Rolling-120": {
+              "corrige": [
+                -0.080834,
+                2.018058
+              ],
+              "detectable_corrige": 1.411076,
+              "detectable_individuel": 1.205435,
+              "ecart": 0.968612,
+              "et": 0.430513,
+              "individuel": [
+                0.148947,
+                1.788277
+              ]
+            }
+          }
+        }
+      },
+      "debut_estimation": "1926-07-01",
+      "derniere_decision": "1971-02-03",
+      "estimateurs": {
+        "Corr. constante": {
+          "conditionnement_median": 202.926703,
+          "cout_annuel": 0.175721,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 2.654001,
+          "rotation": 175.721216,
+          "rotation_moteur": 174.579526,
+          "volatilite": 11.004706,
+          "volatilite_moteur": 11.020319
+        },
+        "EWMA λ=0.94": {
+          "conditionnement_median": 1282.005532,
+          "cout_annuel": 0.896252,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 2.809483,
+          "rotation": 896.251919,
+          "rotation_moteur": 894.782067,
+          "volatilite": 15.263711,
+          "volatilite_moteur": 15.471367
+        },
+        "EWMA λ=0.97": {
+          "conditionnement_median": 588.710806,
+          "cout_annuel": 0.565645,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 2.801276,
+          "rotation": 565.644509,
+          "rotation_moteur": 564.180395,
+          "volatilite": 12.406933,
+          "volatilite_moteur": 12.904182
+        },
+        "Empirique": {
+          "conditionnement_median": 342.12734,
+          "cout_annuel": 0.183357,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 2.82869,
+          "rotation": 183.356612,
+          "rotation_moteur": 181.196117,
+          "volatilite": 10.827475,
+          "volatilite_moteur": 11.101514
+        },
+        "IEWMA": {
+          "conditionnement_median": 335.481593,
+          "cout_annuel": 0.27603,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 2.829421,
+          "rotation": 276.030482,
+          "rotation_moteur": 273.82734,
+          "volatilite": 10.876257,
+          "volatilite_moteur": 11.253883
+        },
+        "Ledoit-Wolf": {
+          "conditionnement_median": 169.600429,
+          "cout_annuel": 0.17854,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 3.778965,
+          "rotation": 178.539718,
+          "rotation_moteur": 175.672411,
+          "volatilite": 10.855059,
+          "volatilite_moteur": 11.116369
+        },
+        "OAS": {
+          "conditionnement_median": 250.199446,
+          "cout_annuel": 0.180209,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 3.116437,
+          "rotation": 180.209089,
+          "rotation_moteur": 177.891236,
+          "volatilite": 10.809183,
+          "volatilite_moteur": 11.080267
+        },
+        "Rolling-120": {
+          "conditionnement_median": 479.52379,
+          "cout_annuel": 0.358203,
+          "exces_variance_max": 0.0,
+          "fenetres_borne": 0,
+          "fenetres_sans_controle_optimalite": 0,
+          "levier_brut_max": 1.0,
+          "levier_brut_moyen": 1.0,
+          "n_effectif_moyen": 2.804459,
+          "rotation": 358.202856,
+          "rotation_moteur": 358.590555,
+          "volatilite": 11.796087,
+          "volatilite_moteur": 12.193828
+        }
+      },
+      "fenetres": 575,
+      "fin_donnees": "1971-03-11",
+      "premiere_decision": "1927-05-05",
+      "repere_1_sur_n": {
+        "rotation": 32.189642,
+        "rotation_moteur": 0.0,
+        "volatilite": 17.037029,
+        "volatilite_moteur": 17.087279
+      },
+      "role": "secondaire"
+    }
+  },
+  "reglages": {
+    "blocs": [
+      6,
+      1,
+      12
+    ],
+    "detention": 21,
+    "estimation": 252,
+    "graine": 42,
+    "tirages": 10000
+  },
+  "version": "snapshot"
+}

@@ -1,0 +1,50 @@
+# CI (B-012) : lint ruff + tests pytest hors ligne (données synthétiques, réseau interdit
+# par tests/conftest.py). ruff et pytest sont installés dans le job seulement : ils ne
+# figurent pas dans requirements.txt (déclarés dans l'extra [dev] de pyproject.toml, mêmes
+# versions). Règles ruff et options pytest : pyproject.toml. PyPortfolioOpt (B-015) : idem,
+# extra [validation], pour tests/test_pypfopt_validation.py.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer ruff
+        run: pip install "ruff==0.17.6"
+      - name: ruff check
+        # Règles (E4, E7, E9, F) et exclusions dans [tool.ruff] de pyproject.toml.
+        run: ruff check portfolio_lab tests outil
+
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Installer les dépendances, pytest et PyPortfolioOpt (validation croisée)
+        run: pip install -r requirements.txt "pytest==9.2.0" "pyportfolioopt==1.6.0"
+      - name: Construire le paquet (pyproject.toml)
+        run: pip wheel --no-deps --wheel-dir "$RUNNER_TEMP/dist" .
+      - name: pytest (hors ligne)
+        run: python -m pytest -p no:cacheprovider
+      - name: Smoke test historique
+        run: python test_pipeline.py

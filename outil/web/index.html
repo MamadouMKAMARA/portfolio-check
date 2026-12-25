@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Comparer des méthodes de portefeuille sur les mêmes données, et savoir si un écart est réel ou dû au hasard.">
+<meta name="theme-color" content="#13293D">
+<title>Portfolio Check</title>
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="polices/YsabeauOffice.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="saut" href="#ensemble" id="saut">Aller aux résultats</a>
+<header class="menu"><div class="marque">Portfolio Check</div>
+<nav aria-label="Pages">
+<a href="#ensemble"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l5-5 4 4 4-6 5 7M3 16c2 0 2 2 4.5 2S9.5 16 12 16s2 2 4.5 2S19 16 21 16"/></svg><span>Vue d’ensemble</span></a>
+<a href="#simulation"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5.5 3.5-5.5 3.5z"/></svg><span>Simulation</span></a>
+<a href="#crises"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h5l4 11 3-6h6M17 15l-5 5-5-5"/></svg><span>Crises</span></a>
+<a href="#conclure"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z"/></svg><span>Peut-on conclure ?</span></a>
+</nav><p class="source" id="source"></p></header>
+
+<main id="contenu">
+<div class="tete"><h1 id="titre" tabindex="-1">Vue d’ensemble</h1><p class="intro"><span id="intro"></span> <button class="lien" type="button" id="b-lexique">Lexique</button></p>
+ <div class="regl" id="regl-m"><label><span>Méthode</span><select id="s-methode"></select></label>
+  <fieldset><legend>Poids maximal par action</legend><div class="cran" id="r-plafond"></div></fieldset>
+  <fieldset><legend>Frais par échange</legend><div class="cran" id="r-frais"></div></fieldset></div>
+ <div class="regl" id="regl-c" hidden><fieldset><legend>Portefeuille</legend><div class="cran" id="r-pf"></div></fieldset></div>
+ <div class="regl" id="regl-p" hidden><label><span>Comparer</span><select id="s-paire"></select></label></div>
+ <div class="act"><button class="bt" type="button" id="b-regl">Autres réglages</button><button class="bt" type="button" id="b-export">Exporter le rapport</button></div></div>
+<div id="message" role="status"></div>
+<div id="etat"></div>
+<noscript><div class="c plein"><h2>JavaScript est désactivé</h2><p>L’outil en a besoin pour dessiner les résultats.</p></div></noscript>
+
+<section data-p="ensemble" hidden>
+ <dl class="c chiffres" id="chiffres"></dl>
+ <div class="gr g2"><div class="pile">
+  <div class="c"><h2 id="t-carte"></h2><div class="leg" id="leg1"></div><svg class="carte" id="carte1" role="slider" tabindex="0" aria-valuemin="0"></svg></div>
+  <div class="c"><h2>Les baisses, méthode par méthode</h2><p>Plus foncé, plus forte. Cliquer pour choisir une méthode.</p><svg class="carte bandes" id="bandes" role="group" aria-label="Baisses des six méthodes dans le temps"></svg></div>
+ </div><div class="pile cote">
+  <div class="c"><h2>Écart avec 1/N</h2><div class="verdict" id="verdict" aria-live="polite"></div><svg class="passe" id="passe" aria-hidden="true"></svg><p class="note" id="v-essais"></p><details class="det" id="v-plus"><summary>Détail</summary><p class="note" id="v-detail"></p></details></div>
+  <div class="c"><h2 id="s-date"></h2><ul class="barres" id="titres"></ul><p class="note" id="t-plus"></p></div>
+ </div></div>
+ <details class="c bas"><summary>Les six méthodes en chiffres</summary><div class="scr" id="tableau"></div><p class="fixes" id="fixes"></p></details>
+</section>
+
+<section data-p="simulation" hidden>
+ <div class="c"><fieldset><legend>Période rejouée</legend><div class="cran per pale" id="r-periode"></div></fieldset><p class="note" id="per-note"></p>
+  <svg class="carte" id="carte2" role="img"></svg>
+  <div class="lecture"><button class="jouer" type="button" id="jouer"></button><input type="range" id="date" aria-label="Date de la décision"><output id="date-t" for="date"></output></div></div>
+ <div class="gr g11 bas"><div class="c"><h2>Poids par secteur</h2><p class="note" id="sect-note"></p><ul class="barres sect" id="sect"></ul></div>
+ <div class="c"><h2>Principales actions</h2><p class="note" id="pos-note"></p><ul class="barres" id="titres2"></ul></div></div>
+</section>
+
+<section data-p="crises" hidden>
+ <div class="gr g2 gc"><div class="pile">
+  <div class="c"><h2>Pertes possibles, en mélangeant des jours passés</h2><p>5 000 scénarios. Ni prévision, ni conseil.</p>
+   <div class="regl"><fieldset><legend>Durée</legend><div class="cran pale" id="r-hor"></div></fieldset><fieldset><legend>Jours tirés par groupes de</legend><div class="cran pale" id="r-bloc"></div></fieldset></div>
+   <svg class="carte" id="histo" role="img"></svg><table id="sim-t"></table></div>
+  <div class="c"><h2>À lire avec les chiffres</h2><ul class="lim" id="lim-c"></ul></div>
+ </div><div class="pile">
+  <div class="c"><h2>Crises rejouées</h2><div id="rejeux"></div></div>
+  <div class="c"><h2>Et si le marché bougeait plus ?</h2><div class="curs"><label for="k-vol">Variations multipliées par <output id="k-vol-t" for="k-vol"></output></label><input type="range" id="k-vol" min="0" max="4" step="1" value="2"><label for="k-cor">Les actions bougent ensemble <output id="k-cor-t" for="k-cor"></output></label><input type="range" id="k-cor" min="0" max="4" step="1" value="2"></div><svg class="carte" id="choc" role="img"></svg><p class="note">Perte dépassée une fois sur vingt, en un mois.</p></div>
+ </div></div>
+</section>
+
+<section data-p="conclure" hidden>
+ <div class="gr g2 gv"><div class="c ras"><svg class="carte" id="ile" role="img"></svg></div>
+ <div class="pile"><div class="c"><div class="grand" id="c-verdict" aria-live="polite"></div><dl class="faits" id="faits"></dl></div></div></div>
+ <div class="c bas"><h2>À lire avec le verdict</h2><ul class="lim" id="limites"></ul></div>
+</section>
+</main>
+
+<dialog id="panneau" aria-labelledby="p-titre"><form method="dialog" novalidate id="form"><header><h2 id="p-titre">Autres réglages</h2><p id="p-intro"></p></header>
+<div class="champs">
+<label><span>Début</span><input type="date" name="debut"></label><label><span>Fin</span><input type="date" name="fin"></label><small class="err large" id="e-dates" hidden></small>
+<label><span>Nombre d’actions visé</span><input type="number" name="titres" min="10" max="120" step="5" inputmode="numeric"></label><label><span>Choix des actions</span><select name="univers"><option value="secteur">Réparties par secteur</option><option value="hasard">Au hasard</option><option value="tous">Toutes</option></select></label><small class="err large" id="e-titres" hidden></small>
+<label><span>Poids maximal, en %</span><input type="number" name="plafond" min="2" max="100" step="1" inputmode="decimal"></label><label><span>Frais par échange, en %</span><input type="number" name="frais" min="0" max="0.5" step="0.05" inputmode="decimal"></label><small class="err large" id="e-plafond" hidden></small><small class="err large" id="e-frais" hidden></small>
+<label class="large"><span>Fréquence des cours</span><select name="frequence"><option value="daily">Chaque jour</option><option value="weekly">Chaque semaine</option><option value="monthly">Chaque mois</option></select></label>
+<label><span>Passé étudié</span><input type="number" name="fenetre" min="12" max="756" inputmode="numeric"></label><label><span>Une décision toutes les</span><input type="number" name="pas" min="1" max="60" inputmode="numeric"></label><small class="avis large" id="a-fenetre"></small><small class="err large" id="e-fenetre" hidden></small><small class="err large" id="e-pas" hidden></small>
+<label class="large"><span>Rendement estimé par</span><select name="rendement"><option value="moyenne">Moyenne passée</option><option value="james-stein">James-Stein, tiré vers la moyenne</option><option value="ewma">Moyenne récente (EWMA)</option></select></label>
+<label class="large"><span>Risque estimé par</span><select name="risque"><option value="ledoit-wolf">Ledoit-Wolf</option><option value="empirique">Covariance empirique</option><option value="glissante">Fenêtre glissante</option><option value="ewma">Risque récent (EWMA)</option></select></label><small class="avis large" id="a-risque"></small>
+<label class="large"><span>Taux sans risque, en % par an</span><input type="number" name="rf" min="0" max="8" step="0.5" inputmode="decimal"></label><small class="err large" id="e-rf" hidden></small>
+<small class="err large" id="e-general" role="alert" hidden></small>
+</div><footer><button class="bt fort" id="b-lancer" type="submit">Lancer le calcul</button><button class="bt" type="button" id="b-fermer">Fermer</button></footer></form></dialog>
+<dialog id="lexique" aria-labelledby="l-titre"><header><h2 id="l-titre">Lexique</h2></header><dl class="mots">
+<div><dt>1/N</dt><dd>Le même poids pour chaque action. Simple et difficile à battre, donc la référence.</dd></div>
+<div><dt>Poids</dt><dd>La part d’une action dans le portefeuille.</dd></div>
+<div><dt>Décision</dt><dd>Le moment où la méthode choisit de nouveaux poids.</dd></div>
+<div><dt>Baisse</dt><dd>Le recul depuis le plus haut déjà atteint. La pire baisse est la plus profonde de la période.</dd></div>
+<div><dt>Perte</dt><dd>Le recul par rapport à la somme de départ.</dd></div>
+<div><dt>Volatilité</dt><dd>L’ampleur habituelle des variations sur un an.</dd></div>
+<div><dt>Sharpe</dt><dd>Le rendement gagné au-delà du taux sans risque, divisé par la volatilité. Plus il est haut, mieux le risque a payé.</dd></div>
+<div><dt>On ne peut pas conclure</dt><dd>L’écart mesuré est assez petit pour venir du hasard. L’outil conclut si p est sous 0,05.</dd></div>
+<div><dt>p</dt><dd>La probabilité de voir un écart au moins aussi grand si les deux méthodes se valaient.</dd></div>
+<div><dt>VaR et CVaR 5&nbsp;%</dt><dd>La perte dépassée une fois sur vingt, et la perte moyenne dans ces cas-là.</dd></div>
+<div><dt>Niveaux optimistes</dt><dd>Seules les actions présentes au S&amp;P 500 aujourd’hui sont étudiées. Les entreprises disparues manquent, ce qui embellit les résultats.</dd></div>
+</dl><footer><button class="bt fort" type="button" id="b-lex-fermer">Fermer</button></footer></dialog>
+</body></html>
