@@ -126,6 +126,6 @@ Le projet est utilisable tel quel, et en pause. Les pistes, par ordre d'intérê
 
 ## Origine
 
-Portfolio Check part de [ML4PM](https://github.com/focapitain/ML4PM), un projet de groupe à Télécom Paris qui compare des méthodes
-de portefeuille ; merci à ses membres. J'ai continué seul, avec une autre question : l'écart entre ces méthodes est-il réel, ou dû au
-hasard ? J'ai pour cela revu le moteur de calcul, et ajouté les tests statistiques, les crises rejouées et l'outil web.
+Je me suis basé sur [ML4PM](https://github.com/focapitain/ML4PM), un projet de groupe à Télécom Paris qui compare des méthodes de
+portefeuille ; merci à ses membres. Portfolio Check pose une autre question : l'écart entre ces méthodes est-il réel, ou dû au hasard ?
+J'ai pour cela revu le moteur de calcul, et ajouté les tests statistiques, les crises rejouées et l'outil web.
