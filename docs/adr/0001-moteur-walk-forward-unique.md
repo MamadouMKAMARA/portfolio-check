@@ -82,7 +82,7 @@ donc trompeur aujourd'hui.
      rebalancement » et « turnover moyen journalier ».
    - Replis : toujours comptés.
    - Rendements : une seule règle pour les trous entre A/B (`ffill`) et les rendements donnés à C.
-5. Lever l'invariant et ajouter la décision aux [principes](../principes.md) **lors de l'acceptation de cet
+5. Lever l'invariant et ajouter la décision aux règles du projet **lors de l'acceptation de cet
    ADR**, pas avant.
 
 ## Conséquences

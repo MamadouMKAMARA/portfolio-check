@@ -1,7 +1,25 @@
-# Documentation des modules — PortfolioLab v2.0.0
+# Le code, module par module
 
-> Un paragraphe par module : rôle, API clé, points d'attention (⚠ = finding d'audit).
-> Détail des contrats : [`architecture_technique.md`](architecture_technique.md) §1.2.
+> Un paragraphe par module : rôle, API clé, points d'attention (⚠).
+> Les codes `B-0xx` et `F1` à `F17`, ici et dans le code, sont les numéros d'un suivi de travail non publié.
+
+## Exemple
+
+Sans Internet, sur des cours inventés : les chiffres ne disent rien du marché.
+
+```python
+import pandas as pd
+import portfolio_lab as pl
+
+actions = pd.DataFrame({"sector": ["Tech"] * 10 + ["Santé"] * 10 + ["Énergie"] * 10},
+                       index=[f"A{i:02d}" for i in range(30)])
+cours = pl.make_synthetic_prices(actions, start="2019-01-01", end="2025-12-31", seed=7)
+
+reglages = pl.ExperimentConfig(cov_estimator=pl.LedoitWolfCovariance(), objective="min_variance",
+                               optimizer=pl.CVXPYOptimizer(), w_max=0.10, risk_free_annual=0.04)
+resultat = pl.run_walk_forward(cours, reglages)
+print(resultat.metrics)  # la méthode, puis 1/N
+```
 
 ## Package `portfolio_lab/`
 
@@ -110,8 +128,7 @@
   5 formulations Markowitz++. Script à `assert`, en complément de `tests/` (pytest).
 - **`scripts/recalcul_readme.py`** (B-048) — Recalcule hors ligne les chiffres du README depuis un snapshot
   de prix bruts, avant et après B-039. S'arrête si un titre est absent plus de 20 séances (B-047). Ne modifie pas le README.
-- **`scripts/exemple_stress.py`** (B-045) — Exemple de simulation et de tests de crise sur les snapshots locaux, écrit
-  [`recalculs/exemple_stress__yfinance_2026-12-23.md`](recalculs/exemple_stress__yfinance_2026-12-23.md).
+- **`scripts/exemple_stress.py`** (B-045) — Exemple de simulation et de tests de crise sur les snapshots locaux.
 - **`scripts/etude_sigma_french.py`** (B-058) — Étude Σ sur les secteurs de Kenneth French : `importer` (zips → snapshots) et
   `calculer` (poids, volatilité, rotation avec dérive, bootstrap, verdicts ; `--comparer` vérifie un rejeu). Réutilise
   `iter_windows`, les estimateurs et `CVXPYOptimizer`, mais sa propre détention, écrite avant que le moteur fasse dériver les poids (B-056) ; ses colonnes « moteur » sont calculées à part, à poids constants.
@@ -125,9 +142,3 @@
   simples, écart de Sharpe et verdict (B-049). **`precalculer.py`** — écrit les résultats fournis (`web/donnees/`).
   **`travail.py`**, **`serveur.py`** — calcul en tâche de fond et API locale. **`web/`** — pages HTML, CSS et JS.
   Guide : [`outil/README.md`](../outil/README.md). Tests : `test_outil.py`, `test_outil_crises.py`, `test_conclure.py`.
-
-## Documents
-
-`README.md` (présentation), `docs/principes.md` (règles, pièges, décisions), `dossier_technique_complet.md`
-(mathématiques exhaustives — ⚠ référence ml_model.py absent),
-`notebooks/results/*.md` (rapports de runs horodatés).

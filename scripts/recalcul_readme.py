@@ -4,7 +4,7 @@
 
 Entrée : un snapshot de prix BRUTS (`portfolio_lab.data_store`) et le snapshot de constituants
 que son manifest nomme. Sortie : un fichier Markdown dans `results/`. Le README n'est jamais
-modifié. Définitions et réglages : `docs/recalculs/reglages_recalcul.md`.
+modifié.
 
 Le calcul est découpé en parties (univers × nettoyage × bloc) gardées dans
 `results/recalcul_parts/`. Un lancement interrompu reprend là où il s'est arrêté ; une partie
@@ -75,7 +75,11 @@ MU_COVARIANCE = {"ewma-0.97": pl.EWMAMean(lam=0.97), "ewma-0.9": pl.EWMAMean(lam
 MU_STRATEGIES = {"sample": "SampleMean", "rolling": "RollingMean", "ewma-0.94": "EWMAMean",
                  "james-stein": "JamesStein", "pca": "PCAFactor"}
 # Avant ces dates, Yahoo rend un cours étranger ou de gré à gré, souvent recopié d'une séance à
-# l'autre : prix ignorés (B-049, décision du 2026-12-23 ; sources : docs/recalculs/cours_repetes_AMCR_SW.md).
+# l'autre : prix ignorés (B-049). Sources :
+# AMCR, fusion avec Bemis achevée, actions échangées au NYSE :
+#   https://www.sec.gov/Archives/edgar/data/1748790/000174879019000003/amcor-2019form10xkxjune302.htm
+# SW, cotation au NYSE annoncée :
+#   https://www.lse.co.uk/rns/SWR/completion-of-listing-tlsqq1xg5cc4hw8.html
 US_LISTING = {"AMCR": "2019-06-11", "SW": "2024-07-08"}
 PERF_COLUMNS = ["CAGR (%)", "Vol annualized (%)", "Sharpe", "Fallback count"]
 TURNOVER = "rotation réelle"

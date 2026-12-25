@@ -7,7 +7,7 @@
 ## Contexte
 
 Les prix étaient retéléchargés à chaque run (F3). Or yfinance réajuste l'historique (dividendes,
-splits) : un même code ne redonne pas les mêmes chiffres. L'invariant 4 des [principes](../principes.md) demande
+splits) : un même code ne redonne pas les mêmes chiffres. Les règles du projet demandent
 que toute table publiée cite un snapshot de données daté.
 
 ## Décision

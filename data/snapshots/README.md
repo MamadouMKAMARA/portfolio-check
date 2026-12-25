@@ -34,11 +34,11 @@ python -c "import datetime as dt; from portfolio_lab.data import get_sp500_const
 
 L'assertion empêche d'enregistrer la liste de repli codée en dur (18 tickers) si Wikipédia est
 inaccessible. Ne jamais écraser un snapshot existant : un nouveau snapshot = un nouveau fichier
-daté, cité tel quel par les tables qui l'utilisent (invariant 4 de `docs/principes.md`).
+daté, cité tel quel par les tables qui l'utilisent.
 
 ## ⚠ Biais de survivance
 
 Un snapshot fige la composition **du jour de capture**, pas celle de chaque date passée. Un
 backtest sur ces tickers ignore les sociétés sorties de l'indice : les comparaisons relatives
-entre stratégies restent valides, les niveaux absolus sont optimistes (`docs/principes.md` §2). Le
+entre stratégies restent valides, les niveaux absolus sont optimistes. Le
 snapshot rend l'univers reproductible ; il ne le rend pas point-in-time.

@@ -21,4 +21,4 @@ Ouvre l'outil sur `http://127.0.0.1:8600`. Aucune dépendance de plus que `requi
 | `web/js/` | `noyau` (formats, état), `graphiques`, `pages`, `calcul`, `app` |
 
 Le serveur n'écoute que cette machine et refuse les requêtes venues d'un autre site. Les pages Crises et Peut-on conclure ? gardent
-toujours les résultats fournis. Charte : [`DESIGN.md`](../DESIGN.md).
+toujours les résultats fournis.

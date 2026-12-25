@@ -1,58 +1,10 @@
 # Portfolio Check
 
-**Portfolio Check compare six méthodes pour répartir un portefeuille d'actions, et dit si l'écart entre elles est réel ou peut venir
-du hasard.**
+**Compare six méthodes pour répartir un portefeuille d'actions, et dit si l'écart entre elles est réel ou peut venir du hasard.**
 
 ![Vue d'ensemble de Portfolio Check : la valeur et les baisses de la diversification maximale depuis 2013, comparées à 1/N, avec le verdict « On ne peut pas conclure »](docs/images/vue_ensemble.webp)
 
-L'outil s'ouvre dans le navigateur et tourne en local, sans Internet. Quatre pages : Vue d'ensemble, Simulation, Crises, Peut-on conclure ?
-Le code de calcul est dans le paquet Python `portfolio_lab`.
-
-## Ce que j'ai trouvé
-
-Test sur des actions du S&P 500, de janvier 2013 à décembre 2025. Chaque mois, la méthode choisit ses poids avec l'année
-passée seulement, puis on mesure la suite. Frais de 0,1 % par échange, 10 % au plus par action.
-
-### 1. Aucune méthode ne bat 1/N de façon démontrée
-
-**1/N** met le même poids sur chaque action : c'est la référence. **Aucun écart de Sharpe avec 1/N ne se distingue du hasard.**
-
-| Méthode | Sharpe (A) | Sharpe (B) | Volatilité (A / B) | Estime le rendement ? |
-|---|---:|---:|---:|---|
-| Sharpe maximal | 0,83 | 0,71 | 17,3 % / 17,3 % | oui |
-| Diversification maximale | 0,79 | 0,80 | 15,1 % / 15,1 % | non |
-| Moyenne-variance | 0,79 | 0,79 | 21,2 % / 21,7 % | oui |
-| **1/N, la référence** | **0,69** | **0,70** | 17,3 % / 17,0 % | non |
-| Parité de risque | 0,67 | 0,69 | 15,7 % / 15,6 % | non |
-| Variance minimale | 0,62 | 0,58 | 13,4 % / 13,5 % | non |
-
-- **Sharpe** : gain par risque pris, au-dessus d'un taux sans risque de 4 %. **Volatilité** : ampleur des variations sur un an.
-- **A et B** : deux groupes d'actions répartis par secteur (66 au début et 77 à la fin pour A, 86 puis 98 pour B).
-- **Exemple** : la diversification maximale dépasse 1/N de 0,10 dans A, mais l'écart réel peut aller de −0,19 à +0,38 (intervalle
-  à 95 %). L'outil affiche +0,08, car son test utilise une autre formule du Sharpe, dite arithmétique.
-
-> **Limite : biais de survie.** Les actions viennent du S&P 500 d'aujourd'hui : celles qui ont disparu manquent. Les niveaux de
-> rendement et de Sharpe sont donc trop beaux. Une seule période est testée.
-
-### 2. Le rendement futur ne se devine pas avec le rendement passé
-
-Cinq façons d'estimer le rendement ont été testées dans le groupe B. Le lien entre le classement prévu et le classement réel des
-actions va de −0,02 à +0,02, sur une échelle de −1 à 1. Aucun ne se distingue de zéro (marges de ± 0,03 à ± 0,10).
-**Conséquence** : le bon score du Sharpe maximal est fragile. Dans A, il passe de 0,83 à 0,36 si l'on change cette seule estimation.
-
-### 3. Une mesure du risque plus savante change surtout les échanges
-
-Sur 49 secteurs américains, de 1972 à 2026, sept mesures du risque sont comparées à la plus simple, pour la variance minimale.
-Pour cinq d'entre elles, l'écart de volatilité est négligeable (seuil fixé d'avance : 0,5 point). Pour les deux autres, la
-volatilité est plus forte, sans que l'on sache si l'écart dépasse ce seuil. La **part échangée**, elle, va de 202 à 1 142 % par an.
-
-**Sources** : [tableau du recalcul](docs/recalculs/recalcul_readme__yfinance_2026-12-23.md) ·
-[intervalles et biais](docs/recalculs/methodes_et_litterature.md) · [étude sur 54 ans](docs/etudes/sigma_french.md) ·
-[résultats complets](docs/resultats.md)
-
-## Lancer l'outil
-
-Il faut Python 3.10 ou plus. Les résultats sont fournis : aucun cours à télécharger.
+## Essayer
 
 ```bash
 git clone https://github.com/MamadouMKAMARA/portfolio-check.git && cd portfolio-check
@@ -60,52 +12,31 @@ pip install -e .
 python -m outil
 ```
 
-Le premier lancement peut prendre une minute.
+Python 3.10 ou plus. Les résultats sont fournis, rien à télécharger. Le premier lancement peut prendre une minute.
 
-Les cours ne sont pas distribués. Sans eux, tout s'affiche, mais « Autres réglages » ne peut pas lancer de nouveau calcul
-([détails](outil/README.md)).
+## Résultat : aucune méthode ne bat 1/N de façon démontrée
 
-## Utiliser le code
+**1/N** met le même poids sur chaque action. C'est la méthode la plus simple, et **aucun écart avec elle ne se distingue du hasard**.
 
-Cet exemple tourne sans Internet, sur des cours inventés : ses chiffres ne disent rien du marché.
+| Méthode | Sharpe (gain par risque pris) | Volatilité |
+|---|---:|---:|
+| Sharpe maximal | 0,83 | 17,3 % |
+| Diversification maximale | 0,79 | 15,1 % |
+| Moyenne-variance | 0,79 | 21,2 % |
+| **1/N, la référence** | **0,69** | 17,3 % |
+| Parité de risque | 0,67 | 15,7 % |
+| Variance minimale | 0,62 | 13,4 % |
 
-```python
-import pandas as pd
-import portfolio_lab as pl
+*66 à 77 actions du S&P 500, de 2013 à 2025, frais compris. Chaque décision n'utilise que le passé.*
 
-actions = pd.DataFrame({"sector": ["Tech"] * 10 + ["Santé"] * 10 + ["Énergie"] * 10},
-                       index=[f"A{i:02d}" for i in range(30)])
-cours = pl.make_synthetic_prices(actions, start="2019-01-01", end="2025-12-31", seed=7)
+- **Le rendement futur ne se devine pas avec le passé** : cinq façons de l'estimer, aucune ne fait mieux que le hasard.
+- **Le risque, lui, se réduit** : la variance minimale varie moins que 1/N (13,4 % contre 17,3 %), sans meilleur Sharpe.
 
-reglages = pl.ExperimentConfig(cov_estimator=pl.LedoitWolfCovariance(), objective="min_variance",
-                               optimizer=pl.CVXPYOptimizer(), w_max=0.10, risk_free_annual=0.04)
-resultat = pl.run_walk_forward(cours, reglages)
-print(resultat.metrics)  # la méthode, puis 1/N
-```
+> **Limite.** Seules les actions encore au S&P 500 aujourd'hui sont étudiées. Les entreprises disparues manquent : les résultats
+> sont trop beaux.
 
-## Comment c'est vérifié
-
-- **Pas de regard vers le futur** : les poids sont choisis sur le passé seul, et des tests le contrôlent.
-- **Mêmes frais pour tous** : 1/N paie aussi les siens.
-- **Échecs visibles** : une décision impossible est remplacée par 1/N et comptée.
-- **Contrôle extérieur** : les poids sont comparés à ceux de la bibliothèque [PyPortfolioOpt](tests/test_pypfopt_validation.py).
-- **Chiffres reproductibles** : les cours sont figés et datés, et leur empreinte est vérifiée ([données](docs/donnees.md)).
-- **Tests automatiques**, sans réseau, à chaque demande de fusion : `pip install -e ".[dev]"`, puis `python -m pytest`.
-
-## Carte du dépôt
-
-| Dossier | Contenu |
-|---|---|
-| [`outil/`](outil/README.md) | l'outil web et ses résultats fournis |
-| [`portfolio_lab/`](docs/modules.md) | le paquet Python : estimations, méthodes, évaluation |
-| [`notebooks/`](notebooks/README.md) | trois comparaisons détaillées |
-| [`scripts/`](scripts) | les calculs qui redonnent les chiffres publiés |
-| [`tests/`](tests) | la suite de tests |
-| [`docs/`](docs) | [principes](docs/principes.md), [architecture](docs/architecture_technique.md), [méthode](docs/methodologie.md), [résultats](docs/resultats.md), études |
+Pour aller plus loin : [résultats complets et sources](docs/resultats.md) · [méthode](docs/methodologie.md) · [code](docs/modules.md)
 
 ## Origine
 
-Ce dépôt est la version publique d'un travail personnel, avec un historique neuf. Il prolonge le code de `portfolio_lab`,
-développé en groupe dans le projet
-[ML4PM](https://github.com/focapitain/ML4PM) (gestion de portefeuille par apprentissage automatique), où il se trouve dans
-`legacy_code/portfolio_lab`. Merci aux membres du groupe : voir leurs contributions sur le dépôt ML4PM.
+Suite personnelle d'un travail de groupe, [ML4PM](https://github.com/focapitain/ML4PM), dont vient le code de départ. Merci à ses membres.

@@ -18,7 +18,7 @@ CI_RULES = ["E4", "E7", "E9", "F"]
 
 @pytest.fixture(scope="module")
 def pyproject() -> dict:
-    # tomllib : Python ≥ 3.11. Le projet annonce ≥ 3.10 (pyproject.toml, docs/conventions.md) :
+    # tomllib : Python ≥ 3.11. Le projet annonce ≥ 3.10 (pyproject.toml) :
     # sous 3.10, seuls les tests qui lisent pyproject.toml sautent, la collecte continue (T-046).
     tomllib = pytest.importorskip("tomllib", reason="tomllib absent (Python < 3.11)")
     with (ROOT / "pyproject.toml").open("rb") as fh:

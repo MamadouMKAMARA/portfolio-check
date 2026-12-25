@@ -10,7 +10,7 @@ Deux familles de tests :
   sorties comparées. Sautés proprement si `pypfopt` n'est pas installé.
 
 Conventions : PyPortfolioOpt travaille en annualisé (×252) ; portfolio_lab estime par
-période, et `solve()` reçoit μ, Σ, rf ANNUALISÉS (invariant 1, docs/principes.md). Les poids ne
+période, et `solve()` reçoit μ, Σ, rf ANNUALISÉS (règle du projet). Les poids ne
 dépendent pas de l'échelle en théorie, mais en pratique CLARABEL s'arrête avant l'optimum
 si Σ est par période (≈ 1e-5) : écart L1 ≈ 7.5e-4 sur min_variance, contre ≈ 1e-7 en
 annualisé. Les comparaisons avec pypfopt se font donc en annualisé.

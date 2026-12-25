@@ -4,7 +4,7 @@
 
 Chaque notebook suit la même trame : **question → hypothèse → variables contrôlées → backtest OOS
 → tables → visualisations → interprétation → exemple concret (100 000 €) → décision**. Une cellule
-finale écrit un **rapport horodaté** dans `results/` (cf. *Journalisation*).
+finale écrit un **rapport horodaté** dans `results/`.
 
 | Notebook | Dimension étudiée | Reste figé sur |
 |----------|-------------------|----------------|
