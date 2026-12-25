@@ -3,24 +3,6 @@
 > Un paragraphe par module : rôle, API clé, points d'attention (⚠).
 > Les codes `B-0xx` et `F1` à `F17`, ici et dans le code, sont les numéros d'un suivi de travail non publié.
 
-## Exemple
-
-Sans Internet, sur des cours inventés : les chiffres ne disent rien du marché.
-
-```python
-import pandas as pd
-import portfolio_lab as pl
-
-actions = pd.DataFrame({"sector": ["Tech"] * 10 + ["Santé"] * 10 + ["Énergie"] * 10},
-                       index=[f"A{i:02d}" for i in range(30)])
-cours = pl.make_synthetic_prices(actions, start="2019-01-01", end="2025-12-31", seed=7)
-
-reglages = pl.ExperimentConfig(cov_estimator=pl.LedoitWolfCovariance(), objective="min_variance",
-                               optimizer=pl.CVXPYOptimizer(), w_max=0.10, risk_free_annual=0.04)
-resultat = pl.run_walk_forward(cours, reglages)
-print(resultat.metrics)  # la méthode, puis 1/N
-```
-
 ## Package `portfolio_lab/`
 
 ### Couche données
