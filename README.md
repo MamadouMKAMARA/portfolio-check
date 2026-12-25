@@ -126,7 +126,6 @@ Le projet est utilisable tel quel, et en pause. Les pistes, par ordre d'intérê
 
 ## Origine
 
-Ce dépôt est la version publique d'un travail personnel, avec un historique neuf. Il prolonge le code de `portfolio_lab`,
-développé en groupe dans le projet
-[ML4PM](https://github.com/focapitain/ML4PM) (gestion de portefeuille par apprentissage automatique), où il se trouve dans
-`legacy_code/portfolio_lab`. Merci aux membres du groupe : voir leurs contributions sur le dépôt ML4PM.
+Portfolio Check part de [ML4PM](https://github.com/focapitain/ML4PM), un projet de groupe à Télécom Paris qui compare des méthodes
+de portefeuille ; merci à ses membres. J'ai continué seul, avec une autre question : l'écart entre ces méthodes est-il réel, ou dû au
+hasard ? J'ai pour cela revu le moteur de calcul, et ajouté les tests statistiques, les crises rejouées et l'outil web.
