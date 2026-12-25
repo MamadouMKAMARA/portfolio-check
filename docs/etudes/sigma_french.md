@@ -134,7 +134,7 @@ Données : [Kenneth R. French Data Library](https://mba.tuck.dartmouth.edu/pages
 version téléchargée le 24 décembre 2026. **Leur redistribution est interdite : ils ne sont pas dans ce dépôt.** Empreintes : [49 secteurs](../../data/manifests/french49_2026-12-24.json),
 [30 secteurs](../../data/manifests/french30_2026-12-24.json).
 
-Le code est dans un dépôt GitHub privé : il faut y avoir accès ou en recevoir une copie. Installation, depuis la racine du dépôt, avec Python 3.10 ou plus :
+Le code est public, dans le dépôt [portfolio-check](https://github.com/MamadouMKAMARA/portfolio-check). Installation, depuis la racine du dépôt, avec Python 3.10 ou plus :
 
 ```bash
 pip install -r requirements.txt
