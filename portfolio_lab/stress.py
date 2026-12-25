@@ -8,7 +8,6 @@
 Aucune donnée n'est comblée : un titre sans prix ou troué pendant la période est une erreur qui le
 nomme, sauf demande explicite de l'exclure. Donner des prix BRUTS : après `clean_prices`, les
 trous sont déjà remplis et ne se voient plus. Aucun de ces chiffres n'est une prévision.
-Fiche : `docs/tickets/B-045-simulation-stress.md`.
 """
 from __future__ import annotations
 
@@ -21,8 +20,7 @@ from scipy.stats import norm
 from .simulation import check_panel, check_weights
 from .walk_forward import run_windows
 
-# (clôture de départ, dernière clôture). Dates reprises des événements de
-# `benchmark_demo/core/presets.py`, choisies APRÈS COUP : elles isolent la baisse. 2008 part de la
+# (clôture de départ, dernière clôture). Dates choisies APRÈS COUP : elles isolent la baisse. 2008 part de la
 # clôture précédant la faillite de Lehman (lundi 2008-09-15), pas du sommet de 2007.
 HISTORICAL_CRISES = {
     "Crise financière 2008": ("2008-09-12", "2009-03-09"),

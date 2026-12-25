@@ -131,7 +131,7 @@ def train_test_split_evaluation(prices: pd.DataFrame,
     Hypothèse optimiste (B-029) : un actif détenu sans données (complètes) sur la période
     future est compté à 0 % de rendement, jamais comme une perte. Il est signalé par un
     `UserWarning` et listé dans la clé `missing_assets` du résultat. Ne corrige pas le biais
-    de survivance (CLAUDE.md §5) : le rend visible.
+    de survivance : le rend visible.
     """
     ppy = periods_per_year(frequency)
     px = resample_prices(prices.sort_index().ffill().dropna(axis=1, how="any"), frequency)

@@ -102,7 +102,7 @@ print(resultat.metrics)  # la méthode, puis 1/N
 - **Mêmes frais pour tous** : 1/N paie aussi les siens.
 - **Échecs visibles** : une décision impossible est remplacée par 1/N et comptée.
 - **Contrôle extérieur** : les poids sont comparés à ceux de la bibliothèque [PyPortfolioOpt](tests/test_pypfopt_validation.py).
-- **Chiffres reproductibles** : les cours sont figés et datés, et leur empreinte est vérifiée ([détails](docs/adr/0002-format-snapshot.md)).
+- **Chiffres reproductibles** : les cours sont figés et datés, et leur empreinte est vérifiée ([détails](data/manifests/README.md)).
 - **Tests automatiques**, sans réseau, à chaque demande de fusion : `pip install -e ".[dev]"`, puis `python -m pytest`.
 
 ## Carte du dépôt

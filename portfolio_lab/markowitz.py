@@ -9,7 +9,7 @@ Contenu
 - `make_variant` : fabrique les 5 formulations standard (standard, linéaire,
   opérationnelle, robuste, ++).
 - `markowitz_walk_forward` : backtest walk-forward HORS ÉCHANTILLON qui suit `w_prev`, le
-  levier et les coûts cumulés. Façade du moteur partagé `walk_forward` (ADR 0001) : il garde
+  levier et les coûts cumulés. Façade du moteur partagé `walk_forward` : il garde
   sa propre politique de repli et ses propres métriques.
 - `calibrate_markowitzpp` : calibration par montée de coordonnées (+25 % / −20 %) avant
   `split_date`, évaluation à partir de cette date ; rend un `CalibrationResult` (B-023).

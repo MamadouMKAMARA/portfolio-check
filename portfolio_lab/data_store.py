@@ -1,4 +1,4 @@
-"""Snapshots de prix datés : Parquet hors git + manifest JSON versionné (B-013, ADR 0002).
+"""Snapshots de prix datés : Parquet hors git + manifest JSON versionné (B-013).
 
 Un snapshot ``<source>_<AAAA-MM-JJ>`` (suffixe ``-xxx`` facultatif) tient en deux fichiers
 sous la racine du dépôt :

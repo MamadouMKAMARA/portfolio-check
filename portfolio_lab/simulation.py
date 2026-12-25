@@ -12,7 +12,7 @@ donné. Une crise absente de l'historique n'apparaît dans aucune trajectoire.
 
 La détention suit le moteur `walk_forward` (quantités fixes entre deux rebalancements, rotation
 contre les poids dérivés, frais retirés du premier jour) ; un test repasse des trajectoires dans
-`run_windows` pour le vérifier. Fiche : `docs/tickets/B-045-simulation-stress.md`.
+`run_windows` pour le vérifier.
 """
 from __future__ import annotations
 

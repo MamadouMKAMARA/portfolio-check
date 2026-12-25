@@ -1,4 +1,4 @@
-"""Golden tests des moteurs walk-forward sur des prix TROUÉS (B-020, étape 0, ADR 0001).
+"""Golden tests des moteurs walk-forward sur des prix TROUÉS (B-020, étape 0).
 
 Les golden de `test_golden_walk_forward.py` n'ont aucun trou intérieur : le `ffill` des moteurs
 A (`backtest.py`) et B (`markowitz.py`) n'y est pas exercé. Ici, les mêmes prix synthétiques
@@ -6,7 +6,7 @@ reçoivent deux trous, sans toucher aux valeurs déjà figées.
 
 Valeurs figées : `tests/golden_gap_values.py`, généré par
     python tests/test_golden_gap.py
-Le régénérer est un CHANGEMENT DE RÉSULTAT : à justifier (ADR 0001, §Procédure).
+Le régénérer est un CHANGEMENT DE RÉSULTAT : à justifier dans le commit, clé par clé.
 
 Les cas C (`cov_eval`, `mean_eval`) reçoivent des rendements de l'appelant (`_returns`, qui fait
 le `ffill`) : ils figent la chaîne prix troués → évaluation, pas un `ffill` du moteur.
@@ -193,8 +193,8 @@ if __name__ == "__main__":
     header = (
         '"""Valeurs figées des golden tests à prix troués (B-020 étape 0). NE PAS ÉDITER À LA MAIN.'
         "\n\nGénéré par `python tests/test_golden_gap.py` sur le code des moteurs ACTUELS.\n"
-        "Toute régénération change un résultat de référence : la justifier dans le ticket\n"
-        '(docs/adr/0001-moteur-walk-forward-unique.md, §Procédure)."""\n\n'
+        "Toute régénération change un résultat de référence : la justifier\n"
+        'dans le commit, clé par clé."""\n\n'
     )
     body = "GOLDEN = " + pprint.pformat(compute_all(), width=100, sort_dicts=True) + "\n"
     GOLDEN_FILE.write_text(header + body, encoding="utf-8")

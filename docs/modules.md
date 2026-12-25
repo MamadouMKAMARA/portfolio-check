@@ -14,8 +14,7 @@
   ⚠ `download_prices` ne persiste rien (figer via `data_store`).
 - **`data_store.py`** — Snapshots de prix datés (B-013) : `save_snapshot`, `load_snapshot`
   (vérifie l'empreinte, `SnapshotIntegrityError`), `list_snapshots`, `prices_sha256`, `Manifest`.
-  Parquet dans `data_cache/` (hors git, à sauvegarder), manifest dans `data/manifests/`
-  ([ADR 0002](adr/0002-format-snapshot.md)). ⚠ Les notebooks ne l'utilisent pas encore.
+  Parquet dans `data_cache/` (hors git, à sauvegarder), manifest dans `data/manifests/`. ⚠ Les notebooks ne l'utilisent pas encore.
 - **`returns.py`** — `compute_returns(prices, "simple"|"log")`, panel rectangulaire
   (`dropna how="any"`) pour l'in-sample ; `drop="all"` garde les NaN par titre, pour le hors
   échantillon (B-039). Même règle que `build_compute_returns_fn` de `backtest_adapter`.
@@ -50,7 +49,7 @@
   Bornes robustes si tous μ < 0 (B-027).
 
 ### Couche évaluation
-- **`walk_forward.py`** — Moteur OOS partagé ([ADR 0001](adr/0001-moteur-walk-forward-unique.md)) :
+- **`walk_forward.py`** — Moteur OOS partagé :
   `iter_windows` (fenêtres et sélection d'actifs) et `run_windows` (poids, turnover, coûts, NAV,
   historique). Sélection sur l'estimation seule ; un rendement manquant en détention vaut 0 et se
   compte dans `missing_test` (B-021). Aucune interception d'erreur : replis, normalisation et métriques appartiennent aux

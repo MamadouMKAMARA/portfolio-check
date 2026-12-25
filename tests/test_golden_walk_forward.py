@@ -3,7 +3,7 @@
 But : figer le comportement d'aujourd'hui avant toute unification des trois moteurs
 (`backtest.walk_forward_backtest`, `markowitz.markowitz_walk_forward`, `cov_eval._iter_windows`
 réutilisé par `mean_eval`). Les moteurs sont unifiés depuis dans `walk_forward.py`, valeurs
-inchangées. Voir `docs/adr/0001-moteur-walk-forward-unique.md` (accepté).
+inchangées.
 
 Données : générées par code (graine fixe), 6 actifs fictifs, dont un qui n'existe qu'à partir
 du jour 300 (sélection d'actifs PAR FENÊTRE). La longueur est choisie pour que la dernière
@@ -13,9 +13,9 @@ ce que les valeurs figées enregistrent.
 
 Valeurs figées : `tests/golden_walk_forward_values.py`, généré par
     python tests/test_golden_walk_forward.py
-Le régénérer est un CHANGEMENT DE RÉSULTAT : à justifier dans le ticket (ADR 0001, §Procédure).
+Le régénérer est un CHANGEMENT DE RÉSULTAT : à justifier dans le commit, clé par clé.
 
-La proposition B-020 a ensuite changé des valeurs (ADR 0001).
+La proposition B-020 a ensuite changé des valeurs.
 """
 from __future__ import annotations
 
@@ -250,7 +250,7 @@ def test_fixture_properties() -> None:
 
 
 def test_frozen_divergences_between_engines(golden) -> None:
-    """Écarts actuels entre moteurs, figés : l'ADR 0001 dit lesquels le moteur unique garde."""
+    """Écarts actuels entre moteurs, figés : le moteur unique en garde une partie."""
     bt_dates = golden["bt_minvar_lw"]["rebalance_dates"]
     mk_dates = golden["mk_linear"]["rebalance_dates"]
     ev_dates = golden["cov_eval_lw"]["test_starts"]
@@ -335,8 +335,8 @@ if __name__ == "__main__":
     header = (
         '"""Valeurs figées des golden tests walk-forward (B-020 étape 1). NE PAS ÉDITER À LA MAIN.\n\n'
         "Généré par `python tests/test_golden_walk_forward.py` sur le code des moteurs ACTUELS.\n"
-        "Toute régénération change un résultat de référence : la justifier dans le ticket\n"
-        '(docs/adr/0001-moteur-walk-forward-unique.md, §Procédure)."""\n\n'
+        "Toute régénération change un résultat de référence : la justifier\n"
+        'dans le commit, clé par clé."""\n\n'
     )
     body = "GOLDEN = " + pprint.pformat(compute_all(), width=100, sort_dicts=True) + "\n"
     GOLDEN_FILE.write_text(header + body, encoding="utf-8")

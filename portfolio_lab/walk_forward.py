@@ -1,4 +1,4 @@
-"""Moteur walk-forward hors échantillon partagé (ADR 0001, B-020).
+"""Moteur walk-forward hors échantillon partagé (B-020).
 
 Module neutre : il n'importe ni `backtest`, ni `markowitz`, ni `cov_eval`, qui en sont les
 façades et les utilisateurs.

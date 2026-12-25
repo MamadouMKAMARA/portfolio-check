@@ -1,8 +1,8 @@
 """Valeurs figées des golden tests à prix troués (B-020 étape 0). NE PAS ÉDITER À LA MAIN.
 
 Généré par `python tests/test_golden_gap.py` sur le code des moteurs ACTUELS.
-Toute régénération change un résultat de référence : la justifier dans le ticket
-(docs/adr/0001-moteur-walk-forward-unique.md, §Procédure)."""
+Toute régénération change un résultat de référence : la justifier
+dans le commit, clé par clé."""
 
 GOLDEN = {'bt_minvar_lw_log': {'columns_first': ['G1', 'G2', 'G3', 'G4', 'G5'],
                       'columns_last': ['G1', 'G2', 'G3', 'G4', 'G5', 'G6'],

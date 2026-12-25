@@ -1,8 +1,8 @@
 """Valeurs figées des golden tests walk-forward (B-020 étape 1). NE PAS ÉDITER À LA MAIN.
 
 Généré par `python tests/test_golden_walk_forward.py` sur le code des moteurs ACTUELS.
-Toute régénération change un résultat de référence : la justifier dans le ticket
-(docs/adr/0001-moteur-walk-forward-unique.md, §Procédure)."""
+Toute régénération change un résultat de référence : la justifier
+dans le commit, clé par clé."""
 
 GOLDEN = {'bt_fallback_equal_weight': {'columns_first': ['G1', 'G2', 'G3', 'G4', 'G5'],
                               'columns_last': ['G1', 'G2', 'G3', 'G4', 'G5', 'G6'],
